@@ -1,9 +1,9 @@
 Masked Holm (120 BPM, Swampy, Weird feeling, ~2 minutes long):
 
 Singles:
-Sappot - Vocal (Plant) - B
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-H - Vocal (Fire) - H
+H - Vocal (Like Kayna) (Fire) - H
 Jehyre - Synth Bass & Jaw Harp (Masked) - Z01
 Blank Monster - Bass (Blank) - BLANK
 
@@ -25,7 +25,7 @@ Quad:
 Z28 - Pipe Organ mixed with Melodica (Plant, Earth, Fire, Masked) - Z28
 
 Chromatics:
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 P07 - Bongos (Chromatic Fire) - P07
 Noosre'Pter - Vocal (Chromatic Masked) - Z17

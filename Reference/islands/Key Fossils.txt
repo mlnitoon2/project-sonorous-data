@@ -5,31 +5,31 @@ Elements: BCEF (Plant, Earth, Cold, Key).
 Monsters are revived from fossils by zapping eggs instead of conventional breeding. Egg requirements and wave schedule TBD.
 
 Singles:
-Sappot - Vocal (Plant) - B
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-BomArr - Vocal (Cold) - E
+BomArr - Vocal (Like Mammott) (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
 BE - ??? (Plant, Cold) - BE
-Hoodwinkz - ??? (Plant, Key) - BF
-CE - ??? (Earth, Cold) - CE
+Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
+CE - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
-Poeq - ??? (Cold, Key) - EF
+Poeq - Piano (Cold, Key) - EF
 
 Triples:
 BCE - ??? (Plant, Earth, Cold) - BCE
 BCF - ??? (Plant, Earth, Key) - BCF
 BEF - ??? (Plant, Cold, Key) - BEF
-Taikor - ??? (Earth, Cold, Key) - CEF
+Taikor - Taiko drum (Earth, Cold, Key) - CEF
 
 Quads:
 BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
 
 Chromatics:
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 Chromakey - ??? (Chromatic Key) - P06
 

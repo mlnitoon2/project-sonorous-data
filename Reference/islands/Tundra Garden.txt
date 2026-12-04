@@ -5,42 +5,42 @@ Warped theme: Cold (proposed).
 Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
 Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
-Mawrus - Vocal (Water, Cold) - DE
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
+CE - Drum (Earth, Cold) - CE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
-Pluckdae - ??? (Air, Plant, Water) - ABD
+Plandreef - Oboe (Air, Plant, Earth) - ABC
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
 ABE - ??? (Air, Plant, Cold) - ABE
-Errnst - ??? (Air, Earth, Water) - ACD
+Errnst - Maracas (Air, Earth, Water) - ACD
 ACE - ??? (Air, Earth, Cold) - ACE
 ADE - ??? (Air, Water, Cold) - ADE
-Tambrello - ??? (Plant, Earth, Water) - BCD
+Tambrello - Cymbals (Plant, Earth, Water) - BCD
 BCE - ??? (Plant, Earth, Cold) - BCE
 BDE - ??? (Plant, Water, Cold) - BDE
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:
-Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
 ABDE - ??? (Air, Plant, Water, Cold) - ABDE
 ACDE - ??? (Air, Earth, Water, Cold) - ACDE
-Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
+Wrure - Distorted vocal synthesizer (Plant, Earth, Water, Cold) - BCDE
 
 Quints:
 ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
@@ -49,11 +49,11 @@ Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
-Shado'Pup eh-tree - ??? (Warped Cold) - I
+Shado'Pup eh-tree - Vocal (Like Pentumbra) (Warped Cold) - I
 
 Seasonals:
 S14 - ??? (Tundra Garden) - S14

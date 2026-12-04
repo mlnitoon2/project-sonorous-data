@@ -3,21 +3,21 @@ Roadmap: December 29, 2028.
 Elements: ABDE
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
-Mawrus - Vocal (Water, Cold) - DE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
-Pluckdae - ??? (Air, Plant, Water) - ABD
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
 ABE - ??? (Air, Plant, Cold) - ABE
 ADE - ??? (Air, Water, Cold) - ADE
 BDE - ??? (Plant, Water, Cold) - BDE
@@ -28,11 +28,11 @@ ABDE - ??? (Air, Plant, Water, Cold) - ABDE
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
-Shado'Pup eh-tree - ??? (Warped Cold) - I
+Shado'Pup eh-tree - Vocal (Like Pentumbra) (Warped Cold) - I
 
 Seasonals:
 Stalagavive - Snow Crushing (Ice Cave) - S11

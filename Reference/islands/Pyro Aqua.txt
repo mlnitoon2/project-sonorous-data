@@ -5,26 +5,26 @@ Warped theme: Water (proposed).
 Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
-H - Vocal (Fire) - H
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
+H - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
 AH - Vocal (Air, Fire) - AH
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
 BH - Cajón (Plant, Fire) - BH
-Mawrus - Vocal (Water, Cold) - DE
-Autotuna - ??? (Water, Fire) - DH
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
+Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
 EH - ??? (Cold, Fire) - EH
 
 Triples:
-Pluckdae - ??? (Air, Plant, Water) - ABD
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
 ABE - ??? (Air, Plant, Cold) - ABE
 ABH - ??? (Air, Plant, Fire) - ABH
 ADE - ??? (Air, Water, Cold) - ADE
@@ -48,12 +48,12 @@ ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:
-Diamond Lights - ??? (Warped Water) - J
+Diamond Lights - Music box (like Fluoress) (Warped Water) - J
 
 Seasonals:
 S17 - ??? (Pyro Aqua) - S17

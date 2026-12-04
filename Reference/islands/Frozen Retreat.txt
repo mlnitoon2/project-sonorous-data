@@ -1,16 +1,16 @@
 Frozen Retreat (100 BPM, Calm feeling ~3 minutes long):
 
 Singles:
-Flocket - Choir (Air) - A
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Flocket - Choir VST (Air) - A
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 P'opsiccelle - Jingle Bells (Freeze) - Z02
 Blank Monster - Bass (Blank) - BLANK
 
 Doubles:
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
-Mawrus - Vocal (Water, Cold) - DE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 Z30 - Woodblock (Air, Freeze) - Z30
 Z31 - Triangle (Water, Freeze) - Z31
 Z32 - Stylophone (Cold, Freeze) - Z32

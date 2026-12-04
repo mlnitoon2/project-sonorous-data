@@ -4,25 +4,25 @@ Type: Zapping island. Listed monsters are from the current shop. S01 is shared, 
 
 Doubles:
 Orglyn - Pipe Organ (Air, Earth) - AC
-Burmarrow - ??? (Air, Key) - AF
-Hoodwinkz - ??? (Plant, Key) - BF
+Burmarrow - Harp (Air, Key) - AF
+Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
-Mawrus - Vocal (Water, Cold) - DE
-Autotuna - ??? (Water, Fire) - DH
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
+Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
 
 Triples:
-Pluckdae - ??? (Air, Plant, Water) - ABD
-Yaţay'a - ??? (Air, Earth, Key) - ACF
-Clackire - ??? (Air, Water, Key) - ADF
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
+Yaţay'a - Vocal (Like Peckidna) (Air, Earth, Key) - ACF
+Clackire - Rhythm bone (Air, Water, Key) - ADF
 BCF - ??? (Plant, Earth, Key) - BCF
-Gawtwurm - ??? (Plant, Water, Key) - BDF
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Gawtwurm - Synthesized muted electric guitar (Plant, Water, Key) - BDF
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Warped:
-Twachinid - ??? (Warped Plant) - G
-Shado'Pup eh-tree - ??? (Warped Cold) - I
+Twachinid - Electronic keyboard (Warped Plant) - G
+Shado'Pup eh-tree - Vocal (Like Pentumbra) (Warped Cold) - I
 Melasquido - ??? (Warped Cold, Warped Water) - IJ
-Diamond Lights - ??? (Warped Water) - J
+Diamond Lights - Music box (like Fluoress) (Warped Water) - J
 Mecalido - Melodica (Warped Key) - K
 
 Seasonals:

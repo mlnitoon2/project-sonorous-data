@@ -3,28 +3,28 @@ Status: Existing island (game island ID 4).
 Current compiler/shop roster is CDEF.
 
 Singles:
-Flocket - Choir (Air) - A
+Flocket - Choir VST (Air) - A
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
 
 Doubles:
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
+CE - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
-Mawrus - Vocal (Water, Cold) - DE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 WaaVox - Otamatone (Water, Key) - DF
-Poeq - ??? (Cold, Key) - EF
+Poeq - Piano (Cold, Key) - EF
 
 Triples:
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 SynchLock - Synth (Earth, Water, Key) - CDF
-Taikor - ??? (Earth, Cold, Key) - CEF
-Bouldin - Whistle (Water, Cold, Key) - DEF
+Taikor - Taiko drum (Earth, Cold, Key) - CEF
+Bouldin - Flute (Water, Cold, Key) - DEF
 
 Quads:
-Didgeridoo - Didgeridoo (Earth, Water, Cold, Key) - CDEF
+Didgeridoo - take a wild guess man (Earth, Water, Cold, Key) - CDEF
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01

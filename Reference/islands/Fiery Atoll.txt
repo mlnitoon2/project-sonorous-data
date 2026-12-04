@@ -3,13 +3,13 @@ Roadmap: February 2, 2029. Same element combination as MSM Fire Haven.
 Elements: ABCH
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-H - Vocal (Fire) - H
+H - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 AH - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
@@ -17,7 +17,7 @@ BH - Cajón (Plant, Fire) - BH
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 
 Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
+Plandreef - Oboe (Air, Plant, Earth) - ABC
 ABH - ??? (Air, Plant, Fire) - ABH
 ACH - Flugelhorn (Air, Earth, Fire) - ACH
 BCH - Muted Tuba (Plant, Earth, Fire) - BCH
@@ -28,7 +28,7 @@ ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
 Chromatics:
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:

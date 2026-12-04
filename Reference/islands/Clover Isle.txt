@@ -3,36 +3,36 @@ Status: Admin-only prototype (game island ID 7).
 Elements: BCDE (current prototype roster).
 
 Singles:
-Sappot - Vocal (Plant) - B
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
-Mawrus - Vocal (Water, Cold) - DE
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
+CE - Drum (Earth, Cold) - CE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
-Tambrello - ??? (Plant, Earth, Water) - BCD
+Tambrello - Cymbals (Plant, Earth, Water) - BCD
 BCE - ??? (Plant, Earth, Cold) - BCE
 BDE - ??? (Plant, Water, Cold) - BDE
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:
-Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
+Wrure - Distorted vocal synthesizer (Plant, Earth, Water, Cold) - BCDE
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
-Twachinid - ??? (Warped Plant) - G
+Twachinid - Electronic keyboard (Warped Plant) - G
 
 Seasonals:
 Boid'uck - Bodhrán (Clover Isle) - S06

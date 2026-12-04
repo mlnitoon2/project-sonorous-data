@@ -5,38 +5,38 @@ Warped theme: Earth (proposed).
 Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-H - Vocal (Fire) - H
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+H - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
 AH - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BH - Cajón (Plant, Fire) - BH
-Wamphyb - Vocal (Earth, Water) - CD
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
-Autotuna - ??? (Water, Fire) - DH
+Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
 
 Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
-Pluckdae - ??? (Air, Plant, Water) - ABD
+Plandreef - Oboe (Air, Plant, Earth) - ABC
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
 ABH - ??? (Air, Plant, Fire) - ABH
-Errnst - ??? (Air, Earth, Water) - ACD
+Errnst - Maracas (Air, Earth, Water) - ACD
 ACH - Flugelhorn (Air, Earth, Fire) - ACH
 ADH - ??? (Air, Water, Fire) - ADH
-Tambrello - ??? (Plant, Earth, Water) - BCD
+Tambrello - Cymbals (Plant, Earth, Water) - BCD
 BCH - Muted Tuba (Plant, Earth, Fire) - BCH
 BDH - ??? (Plant, Water, Fire) - BDH
 CDH - ??? (Earth, Water, Fire) - CDH
 
 Quads:
-Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
 ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
 ABDH - ??? (Air, Plant, Water, Fire) - ABDH
 ACDH - ??? (Air, Earth, Water, Fire) - ACDH
@@ -49,7 +49,7 @@ Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:

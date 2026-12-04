@@ -3,24 +3,24 @@ Air Natural Quad. Release date TBD.
 Elements: ACDE
 
 Singles:
-Flocket - Choir (Air) - A
+Flocket - Choir VST (Air) - A
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 
 Doubles:
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
-Mawrus - Vocal (Water, Cold) - DE
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
+CE - Drum (Earth, Cold) - CE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
-Errnst - ??? (Air, Earth, Water) - ACD
+Errnst - Maracas (Air, Earth, Water) - ACD
 ACE - ??? (Air, Earth, Cold) - ACE
 ADE - ??? (Air, Water, Cold) - ADE
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:
 ACDE - ??? (Air, Earth, Water, Cold) - ACDE

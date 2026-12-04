@@ -3,36 +3,36 @@ Status: Existing island (game island ID 1).
 Elements: ABCD (current game roster).
 
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
 Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
-Wamphyb - Vocal (Earth, Water) - CD
+Sprimba - Marimba (Plant, Water) - BD
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
 
 Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
-Pluckdae - ??? (Air, Plant, Water) - ABD
-Errnst - ??? (Air, Earth, Water) - ACD
-Tambrello - ??? (Plant, Earth, Water) - BCD
+Plandreef - Oboe (Air, Plant, Earth) - ABC
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
+Errnst - Maracas (Air, Earth, Water) - ACD
+Tambrello - Cymbals (Plant, Earth, Water) - BCD
 
 Quads:
-Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 
 Warped:
-Diamond Lights - ??? (Warped Water) - J
+Diamond Lights - Music box (like Fluoress) (Warped Water) - J
 
 Seasonals:
 Fhool'Djuu - ??? (Jewel Paradise) - S01
