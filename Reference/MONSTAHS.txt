@@ -213,7 +213,7 @@ S15 - ??? (Blaze Temple) - S15
 S16 - ??? (Infernal Citadel) - S16
 S17 - ??? (Pyro Aqua) - S17
 S18 - ??? (Ember Overgrowth) - S18
-S19 - ??? (Unnamed Air Island) - S19
+S19 - ??? (Marble Mirage) - S19
 
 Other monsters:
 Blank Monster - Bass (Blank) - BLANK
