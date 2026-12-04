@@ -1,0 +1,45 @@
+name: Sync monster references
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Reference/MONSTAHS.txt'
+      - 'Reference/islands/**'
+      - 'Reference/Jehyre/**'
+      - 'scripts/sync_monster_references.py'
+      - '.github/workflows/sync-monsters.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-monster-references
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Synchronize references
+        run: |
+          python scripts/sync_monster_references.py
+          python scripts/sync_monster_references.py --check
+      - name: Commit updated references
+        run: |
+          git add Reference/islands Reference/Jehyre
+          if git diff --cached --quiet; then
+            echo 'References are already synchronized.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync monster references from MONSTAHS.txt'
+          git push origin HEAD:main

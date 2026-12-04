@@ -1,6 +1,6 @@
 Jewel Paradise
 Status: Existing island (game island ID 1).
-Current game roster is ABCD. Earlier island plan used BCDE for Jewel Paradise; both are documented, not reconciled.
+Elements: ABCD (current game roster).
 
 Singles:
 Flocket - Choir (Air) - A

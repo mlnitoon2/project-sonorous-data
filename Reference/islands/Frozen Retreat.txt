@@ -5,7 +5,7 @@ Flocket - Choir (Air) - A
 Dewdish - Vocal (Water) - D
 BomArr - Vocal (Cold) - E
 P'opsiccelle - Jingle Bells (Freeze) - Z02
-Blank Monster - Droning Bass (Blank) - BLANK
+Blank Monster - Bass (Blank) - BLANK
 
 Doubles:
 Sichord - Harpsichord (Air, Water) - AD

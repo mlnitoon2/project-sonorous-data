@@ -1,30 +1,41 @@
 Fiery Atoll
-Roadmap: February 2, 2029. Earlier name: Ember Atoll.
-Elements: CDEH
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Roadmap: February 2, 2029. Same element combination as MSM Fire Haven.
+Elements: ABCH
 
 Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
 H - Vocal (Fire) - H
 
 Doubles:
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+AH - Vocal (Air, Fire) - AH
+Arackuotair - Ukulele (Plant, Earth) - BC
+BH - Cajón (Plant, Fire) - BH
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
-Mawrus - Vocal (Water, Cold) - DE
-Autotuna - ??? (Water, Fire) - DH
-EH - ??? (Cold, Fire) - EH
 
 Triples:
-Construkt'i - ??? (Earth, Water, Cold) - CDE
-CDH - ??? (Earth, Water, Fire) - CDH
-CEH - ??? (Earth, Cold, Fire) - CEH
-DEH - ??? (Water, Cold, Fire) - DEH
+Plandreef - ??? (Air, Plant, Earth) - ABC
+ABH - ??? (Air, Plant, Fire) - ABH
+ACH - Flugelhorn (Air, Earth, Fire) - ACH
+BCH - Muted Tuba (Plant, Earth, Fire) - BCH
 
 Quads:
-CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
+ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
+
+Chromatics:
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+TBD (no confirmed monster ID).
 
 Seasonals:
 Tiki-Tiki - Lava Sloshing (Fiery Atoll) - S12
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

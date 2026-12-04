@@ -1,13 +1,12 @@
 Ice Cave
 Roadmap: December 29, 2028.
 Elements: ABDE
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
 
 Singles:
 Flocket - Choir (Air) - A
 Sappot - Vocal (Plant) - B
 Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
+BomArr - Vocal (Cold) - E
 
 Doubles:
 TuBoogul - ??? (Air, Plant) - AB
@@ -26,5 +25,17 @@ BDE - ??? (Plant, Water, Cold) - BDE
 Quads:
 ABDE - ??? (Air, Plant, Water, Cold) - ABDE
 
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+
+Warped:
+Shado'Pup eh-tree - ??? (Warped Cold) - I
+
 Seasonals:
 Stalagavive - Snow Crushing (Ice Cave) - S11
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

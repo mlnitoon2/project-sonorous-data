@@ -3,7 +3,7 @@ Flocket - Choir (Air) - A
 Sappot - Vocal (Plant) - B
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
+BomArr - Vocal (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
 H - Vocal (Fire) - H
 
@@ -24,7 +24,7 @@ CE - ??? (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 Mawrus - Vocal (Water, Cold) - DE
-WaaVox - ??? (Water, Key) - DF
+WaaVox - Otamatone (Water, Key) - DF
 Autotuna - ??? (Water, Fire) - DH
 Poeq - ??? (Cold, Key) - EF
 EH - ??? (Cold, Fire) - EH
@@ -112,6 +112,85 @@ ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
 ACDEH - ??? (Air, Earth, Water, Cold, Fire) - ACDEH
 BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
 
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Chromakey - ??? (Chromatic Key) - P06
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+Twachinid - ??? (Warped Plant) - G
+Shado'Pup eh-tree - ??? (Warped Cold) - I
+Melasquido - ??? (Warped Cold, Warped Water) - IJ
+Diamond Lights - ??? (Warped Water) - J
+Mecalido - Melodica (Warped Key) - K
+
+Factory Singles:
+Jehyre - Synth Bass & Jaw Harp (Masked) - Z01
+P'opsiccelle - Jingle Bells (Freeze) - Z02
+GeahrHeed - Ratchet (Industry) - Z03
+Flohr-Tri - Clock ticking (Forgotten) - Z04
+
+Factory Doubles:
+Friage - Low-pitched Synth & Metal banging (Freeze, Industry) - Z05
+HurdyFreezy - Hurdy Gurdy (Freeze, Masked) - Z06
+ChaSis - Chainsaw (Masked, Industry) - Z07
+Bepis Shoo - Vocal whispering (Masked, Forgotten) - Z08
+Aannee - Celesta (Freeze, Forgotten) - Z09
+ExtaByt - Claves (Industry, Forgotten) - Z10
+Z22 - Vocal (Plant, Masked) - Z22
+Z23 - Upright Bass (Earth, Masked) - Z23
+Z24 - Steel Tongue Drum (Fire, Masked) - Z24
+Z30 - Woodblock (Air, Freeze) - Z30
+Z31 - Triangle (Water, Freeze) - Z31
+Z32 - Stylophone (Cold, Freeze) - Z32
+Z38 - Hydraulic Piston (Air, Industry) - Z38
+Z39 - Drum Kit (Earth, Industry) - Z39
+Z40 - Sync-Lead Synth (Fire, Industry) - Z40
+Z46 - Double Bass (Earth, Forgotten) - Z46
+Z47 - Babendil (Water, Forgotten) - Z47
+Flohr-Sevin - Vocal (Key, Forgotten) - Z48
+
+Factory Triples:
+Flohr-Too - Crash Cymbal (Freeze, Industry, Forgotten) - Z11
+FactorWoof - Dog barking vocal (Masked, Industry, Forgotten) - Z12
+Stukin Twentree - Vocal (Freeze, Masked, Forgotten) - Z13
+Veilumura - Dulcimer (Freeze, Masked, Industry) - Z14
+Z25 - Sitar (Plant, Earth, Masked) - Z25
+Z26 - Stone Lithophone (Earth, Fire, Masked) - Z26
+Z27 - Vocal (Plant, Fire, Masked) - Z27
+Z33 - Vocal (Air, Water, Freeze) - Z33
+Z34 - Glockenspiel (Water, Cold, Freeze) - Z34
+Z35 - Wolf howling vocal (Air, Cold, Freeze) - Z35
+Z41 - Electric Guitar (Air, Earth, Industry) - Z41
+Z42 - Potion Bubbling (Air, Fire, Industry) - Z42
+Z43 - Acid Sizzling (Earth, Fire, Industry) - Z43
+Z49 - Geiger Counter (Earth, Water, Forgotten) - Z49
+Z50 - Metronome (Earth, Key, Forgotten) - Z50
+Z51 - Vibraslap (Water, Key, Forgotten) - Z51
+
+Factory Quads:
+Flohr-Uon - Electric Guitar (Freeze, Masked, Industry, Forgotten) - Z15
+Z28 - Pipe Organ mixed with Melodica (Plant, Earth, Fire, Masked) - Z28
+Z36 - Vocal (Air, Water, Cold, Freeze) - Z36
+Z44 - Siren (Air, Earth, Fire, Industry) - Z44
+Z52 - Pyrophone (Earth, Water, Key, Forgotten) - Z52
+
+Factory Chromatics:
+SipliccTuch ST4-750U - Ondes Martenot (Chromatic Freeze) - Z16
+Noosre'Pter - Vocal (Chromatic Masked) - Z17
+Girdow - Bass Guitar (Chromatic Industry) - Z18
+Boxter - Calliope (Chromatic Forgotten) - Z19
+
+Factory Warped:
+Schrog - Waterphone (Warped Industry) - Z20
+Z29 - Bit Crushed Synth (Warped Masked) - Z29
+Z37 - Cello (Warped Freeze) - Z37
+Z53 - Church Bells (Warped Forgotten) - Z53
+
 Seasonals:
 Fhool'Djuu - ??? (Jewel Paradise) - S01
 Mourngle - Vocal (Screaming) (Key Island) - S02
@@ -131,7 +210,16 @@ S15 - ??? (Blaze Temple) - S15
 S16 - ??? (Infernal Citadel) - S16
 S17 - ??? (Pyro Aqua) - S17
 S18 - ??? (Ember Overgrowth) - S18
-S19 - ??? (Fire Haven) - S19
-S20 - ??? (Mushfire Gloop) - S20
-S21 - ??? (Melting Core) - S21
-S22 - ??? (Fire Oasis) - S22
+S19 - ??? (Unnamed Air Island) - S19
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK
+Sprato - ??? (Blank) - MM01
+Timpspoar - ??? (Blank) - MM02
+Stinging Strings - ??? (Blank) - MM03
+Cakoree - ??? (Blank) - MM04
+Rare Furcorn - ??? (Plant, Cold) - RAREFURCORN
+Cori - ??? (Freeze, Air, Warped Plant, Foolz Day) - RIOT
+Triple T - ??? (Industry, Foolz Day) - TUNG
+
+# Z21 is the obsolete reference for S03; Z45 is unassigned. Do not reuse live IDs.

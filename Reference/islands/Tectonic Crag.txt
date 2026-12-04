@@ -1,7 +1,41 @@
 Tectonic Crag
-Roadmap: July 13, 2029. Exact element combination not confirmed.
-Elements: TBD
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Roadmap: July 13, 2029. Earth quad; proposed assignment.
+Elements: ABCE
+
+Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+BomArr - Vocal (Cold) - E
+
+Doubles:
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+AE - Vocal (Air, Cold) - AE
+Arackuotair - Ukulele (Plant, Earth) - BC
+BE - ??? (Plant, Cold) - BE
+CE - ??? (Earth, Cold) - CE
+
+Triples:
+Plandreef - ??? (Air, Plant, Earth) - ABC
+ABE - ??? (Air, Plant, Cold) - ABE
+ACE - ??? (Air, Earth, Cold) - ACE
+BCE - ??? (Plant, Earth, Cold) - BCE
+
+Quads:
+ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
+
+Chromatics:
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+
+Warped:
+TBD (no confirmed monster ID).
 
 Seasonals:
 S13 - ??? (Tectonic Crag) - S13
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

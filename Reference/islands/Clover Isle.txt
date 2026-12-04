@@ -1,12 +1,12 @@
 Clover Isle
 Status: Admin-only prototype (game island ID 7).
-Admin-only prototype uses BCDE in the current shop. Historical planned roster is ABCD; see planned roster below.
+Elements: BCDE (current prototype roster).
 
 Singles:
 Sappot - Vocal (Plant) - B
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
+BomArr - Vocal (Cold) - E
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
@@ -39,27 +39,3 @@ Boid'uck - Bodhrán (Clover Isle) - S06
 
 Other monsters:
 Blank Monster - Bass (Blank) - BLANK
-
-Planned ABCD elemental roster:
-Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
-oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-
-Doubles:
-TuBoogul - ??? (Air, Plant) - AB
-Orglyn - Pipe Organ (Air, Earth) - AC
-Sichord - Harpsichord (Air, Water) - AD
-Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
-Wamphyb - Vocal (Earth, Water) - CD
-
-Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
-Pluckdae - ??? (Air, Plant, Water) - ABD
-Errnst - ??? (Air, Earth, Water) - ACD
-Tambrello - ??? (Plant, Earth, Water) - BCD
-
-Quads:
-Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
