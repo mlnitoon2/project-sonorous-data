@@ -1,74 +1,74 @@
 Singles:
-A - ??? (Air) - A
-B - ??? (Plant) - B
-C - ??? (Earth) - C
-D - ??? (Water) - D
-E - ??? (Cold) - E
-F - ??? (Key) - F
-H - ??? (Fire) - H
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+H - Vocal (Fire) - H
 
 Doubles:
-AB - ??? (Air, Plant) - AB
-AC - ??? (Air, Earth) - AC
-AD - ??? (Air, Water) - AD
-AE - ??? (Air, Cold) - AE
-AF - ??? (Air, Key) - AF
-AH - ??? (Air, Fire) - AH
-BC - ??? (Plant, Earth) - BC
-BD - ??? (Plant, Water) - BD
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+Sichord - Harpsichord (Air, Water) - AD
+AE - Vocal (Air, Cold) - AE
+Burmarrow - ??? (Air, Key) - AF
+AH - Vocal (Air, Fire) - AH
+Arackuotair - Ukulele (Plant, Earth) - BC
+Sprimba - Percussion (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
-BF - ??? (Plant, Key) - BF
-BH - ??? (Plant, Fire) - BH
-CD - ??? (Earth, Water) - CD
+Hoodwinkz - ??? (Plant, Key) - BF
+BH - Cajón (Plant, Fire) - BH
+Wamphyb - Vocal (Earth, Water) - CD
 CE - ??? (Earth, Cold) - CE
-CF - ??? (Earth, Key) - CF
-CH - ??? (Earth, Fire) - CH
-DE - ??? (Water, Cold) - DE
-DF - ??? (Water, Key) - DF
-DH - ??? (Water, Fire) - DH
-EF - ??? (Cold, Key) - EF
+Bopell - Bells (Earth, Key) - CF
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+Mawrus - Vocal (Water, Cold) - DE
+WaaVox - ??? (Water, Key) - DF
+Autotuna - ??? (Water, Fire) - DH
+Poeq - ??? (Cold, Key) - EF
 EH - ??? (Cold, Fire) - EH
 FH - ??? (Key, Fire) - FH
 
 Triples:
-ABC - ??? (Air, Plant, Earth) - ABC
-ABD - ??? (Air, Plant, Water) - ABD
+Plandreef - ??? (Air, Plant, Earth) - ABC
+Pluckdae - ??? (Air, Plant, Water) - ABD
 ABE - ??? (Air, Plant, Cold) - ABE
 ABF - ??? (Air, Plant, Key) - ABF
 ABH - ??? (Air, Plant, Fire) - ABH
-ACD - ??? (Air, Earth, Water) - ACD
+Errnst - ??? (Air, Earth, Water) - ACD
 ACE - ??? (Air, Earth, Cold) - ACE
-ACF - ??? (Air, Earth, Key) - ACF
-ACH - ??? (Air, Earth, Fire) - ACH
+Yaţay'a - ??? (Air, Earth, Key) - ACF
+ACH - Flugelhorn (Air, Earth, Fire) - ACH
 ADE - ??? (Air, Water, Cold) - ADE
-ADF - ??? (Air, Water, Key) - ADF
+Clackire - ??? (Air, Water, Key) - ADF
 ADH - ??? (Air, Water, Fire) - ADH
 AEF - ??? (Air, Cold, Key) - AEF
 AEH - ??? (Air, Cold, Fire) - AEH
 AFH - ??? (Air, Key, Fire) - AFH
-BCD - ??? (Plant, Earth, Water) - BCD
+Tambrello - ??? (Plant, Earth, Water) - BCD
 BCE - ??? (Plant, Earth, Cold) - BCE
 BCF - ??? (Plant, Earth, Key) - BCF
-BCH - ??? (Plant, Earth, Fire) - BCH
+BCH - Muted Tuba (Plant, Earth, Fire) - BCH
 BDE - ??? (Plant, Water, Cold) - BDE
-BDF - ??? (Plant, Water, Key) - BDF
+Gawtwurm - ??? (Plant, Water, Key) - BDF
 BDH - ??? (Plant, Water, Fire) - BDH
 BEF - ??? (Plant, Cold, Key) - BEF
 BEH - ??? (Plant, Cold, Fire) - BEH
 BFH - ??? (Plant, Key, Fire) - BFH
-CDE - ??? (Earth, Water, Cold) - CDE
-CDF - ??? (Earth, Water, Key) - CDF
+Construkt'i - ??? (Earth, Water, Cold) - CDE
+SynchLock - Synth (Earth, Water, Key) - CDF
 CDH - ??? (Earth, Water, Fire) - CDH
-CEF - ??? (Earth, Cold, Key) - CEF
+Taikor - ??? (Earth, Cold, Key) - CEF
 CEH - ??? (Earth, Cold, Fire) - CEH
 CFH - ??? (Earth, Key, Fire) - CFH
-DEF - ??? (Water, Cold, Key) - DEF
+Bouldin - Whistle (Water, Cold, Key) - DEF
 DEH - ??? (Water, Cold, Fire) - DEH
 DFH - ??? (Water, Key, Fire) - DFH
 EFH - ??? (Cold, Key, Fire) - EFH
 
 Quads:
-ABCD - ??? (Air, Plant, Earth, Water) - ABCD
+Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
 ABCF - ??? (Air, Plant, Earth, Key) - ABCF
 ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
@@ -88,7 +88,7 @@ ADEF - ??? (Air, Water, Cold, Key) - ADEF
 ADEH - ??? (Air, Water, Cold, Fire) - ADEH
 ADFH - ??? (Air, Water, Key, Fire) - ADFH
 AEFH - ??? (Air, Cold, Key, Fire) - AEFH
-BCDE - ??? (Plant, Earth, Water, Cold) - BCDE
+Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
 BCDF - ??? (Plant, Earth, Water, Key) - BCDF
 BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
 BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
@@ -98,7 +98,7 @@ BDEF - ??? (Plant, Water, Cold, Key) - BDEF
 BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
 BDFH - ??? (Plant, Water, Key, Fire) - BDFH
 BEFH - ??? (Plant, Cold, Key, Fire) - BEFH
-CDEF - ??? (Earth, Water, Cold, Key) - CDEF
+Didgeridoo - Didgeridoo (Earth, Water, Cold, Key) - CDEF
 CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
 CDFH - ??? (Earth, Water, Key, Fire) - CDFH
 CEFH - ??? (Earth, Cold, Key, Fire) - CEFH
@@ -113,23 +113,21 @@ ACDEH - ??? (Air, Earth, Water, Cold, Fire) - ACDEH
 BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
 
 Seasonals:
-S01 - ??? (Jewel Paradise) - S01
-S02 - ??? (Sweetdreams Palace) - S02
-S03 - ??? (Key Island) - S03
-S04 - ??? (Jehyre's Factory) - S04
-S05 - ??? (Soft Island) - S05
-S06 - ??? (Clover Island) - S06
-S07 - ??? (Masked Holm) - S07
-S08 - ??? (Frozen Retreat) - S08
-S09 - ??? (Industrial Enclave) - S09
+Fhool'Djuu - ??? (Jewel Paradise) - S01
+Mourngle - Vocal (Screaming) (Key Island) - S02
+Inna-Staetuv-Mind - Music Box (Jehyre's Factory) - S03
+Chislev - Lyre (Sweetdreams Palace) - S04
+Cumulopipe - Bagpipes (Soft Island) - S05
+Boid'uck - Bodhrán (Clover Isle) - S06
+Cwiroh - Güiro (Masked Holm) - S07
+Frird - Bell (Frozen Retreat) - S08
+GeahrBoxx - Gear Ticking (Industrial Enclave) - S09
 S10 - ??? (Forgotten Arcane) - S10
-S11 - ??? (Ice Cave) - S11
-S12 - ??? (Fiery Atoll) - S12
+Stalagavive - Snow Crushing (Ice Cave) - S11
+Tiki-Tiki - Lava Sloshing (Fiery Atoll) - S12
 S13 - ??? (Tectonic Crag) - S13
 S14 - ??? (Tundra Garden) - S14
 S15 - ??? (Blaze Temple) - S15
 S16 - ??? (Infernal Citadel) - S16
 S17 - ??? (Pyro Aqua) - S17
 S18 - ??? (Ember Overgrowth) - S18
-S19 - ??? (Warped Mangrove) - S19
-S20 - ??? (Blank Island) - S20
