@@ -32,7 +32,7 @@ Vyrdiit - Oboe (Chromatic Plant) - P04
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:
-TBD (no confirmed monster ID).
+W03 - ??? (Warped Fire) - W03
 
 Seasonals:
 Tiki-Tiki - Lava Sloshing (Fiery Atoll) - S12

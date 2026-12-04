@@ -1,7 +1,8 @@
 Pyro Aqua
 Original quint island; return date not confirmed.
 Elements: ABDEH
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Warped theme: Water (proposed).
+Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
 Flocket - Choir (Air) - A
@@ -43,6 +44,16 @@ BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
 
 Quints:
 ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+Diamond Lights - ??? (Warped Water) - J
 
 Seasonals:
 S17 - ??? (Pyro Aqua) - S17

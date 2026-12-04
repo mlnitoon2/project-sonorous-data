@@ -1,7 +1,8 @@
 Ember Overgrowth
 Original quint island; return date not confirmed.
 Elements: BCDEH
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Warped theme: Plant (confirmed).
+Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
 Sappot - Vocal (Plant) - B
@@ -43,6 +44,16 @@ CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
 
 Quints:
 BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+Twachinid - ??? (Warped Plant) - G
 
 Seasonals:
 S18 - ??? (Ember Overgrowth) - S18

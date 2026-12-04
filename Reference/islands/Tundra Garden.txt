@@ -1,7 +1,8 @@
 Tundra Garden
 Original quint island; return date not confirmed.
 Elements: ABCDE
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Warped theme: Cold (proposed).
+Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
 Flocket - Choir (Air) - A
@@ -43,6 +44,16 @@ Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
 
 Quints:
 ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+
+Warped:
+Shado'Pup eh-tree - ??? (Warped Cold) - I
 
 Seasonals:
 S14 - ??? (Tundra Garden) - S14

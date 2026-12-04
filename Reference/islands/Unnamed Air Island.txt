@@ -32,7 +32,7 @@ Triturtoud - E-Piano (Chromatic Air) - P03
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
-TBD (no confirmed monster ID).
+W01 - ??? (Warped Air) - W01
 
 Seasonals:
 S19 - ??? (Unnamed Air Island) - S19

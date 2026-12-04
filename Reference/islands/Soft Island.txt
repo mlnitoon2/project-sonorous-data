@@ -1,6 +1,6 @@
 Soft Island
 Status: Existing island (game island ID 3).
-Current shop/teleport roster plus planned seasonal.
+Type: Teleport island. Current shop/teleport roster plus planned seasonal.
 
 Singles:
 Flocket - Choir (Air) - A

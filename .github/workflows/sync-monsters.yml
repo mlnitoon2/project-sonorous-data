@@ -25,21 +25,32 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Synchronize references
+      - name: Synchronize and commit reference updates
+        shell: bash
         run: |
-          python scripts/sync_monster_references.py
-          python scripts/sync_monster_references.py --check
-      - name: Commit updated references
-        run: |
-          git add Reference/islands Reference/Jehyre
-          if git diff --cached --quiet; then
-            echo 'References are already synchronized.'
-            exit 0
-          fi
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Sync monster references from MONSTAHS.txt'
-          git push origin HEAD:main
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/sync_monster_references.py
+            python scripts/sync_monster_references.py --check
+            git add Reference/islands Reference/Jehyre
+            if git diff --cached --quiet; then
+              echo 'References are already synchronized.'
+              exit 0
+            fi
+            git commit -m 'Sync monster references from MONSTAHS.txt'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push failed on attempt $attempt; retrying against latest main."
+            sleep "$((attempt * 2))"
+          done
+          echo '::error::Could not push synchronized references. Check repository write permissions or branch protection.'
+          exit 1

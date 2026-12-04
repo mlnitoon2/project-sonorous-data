@@ -1,7 +1,8 @@
 Blaze Temple
 Original quint island; return date not confirmed.
 Elements: ABCEH
-Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+Warped theme: Fire (proposed).
+Roster: all elemental combinations, five Chromatics and one themed Warped. Planning reference; not confirmed game data.
 
 Singles:
 Flocket - Choir (Air) - A
@@ -43,6 +44,16 @@ BCEH - ??? (Plant, Earth, Cold, Fire) - BCEH
 
 Quints:
 ABCEH - ??? (Air, Plant, Earth, Cold, Fire) - ABCEH
+
+Chromatics:
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+W03 - ??? (Warped Fire) - W03
 
 Seasonals:
 S15 - ??? (Blaze Temple) - S15

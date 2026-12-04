@@ -127,6 +127,9 @@ Shado'Pup eh-tree - ??? (Warped Cold) - I
 Melasquido - ??? (Warped Cold, Warped Water) - IJ
 Diamond Lights - ??? (Warped Water) - J
 Mecalido - Melodica (Warped Key) - K
+W01 - ??? (Warped Air) - W01
+W02 - ??? (Warped Earth) - W02
+W03 - ??? (Warped Fire) - W03
 
 Factory Singles:
 Jehyre - Synth Bass & Jaw Harp (Masked) - Z01
@@ -222,4 +225,5 @@ Rare Furcorn - ??? (Plant, Cold) - RAREFURCORN
 Cori - ??? (Freeze, Air, Warped Plant, Foolz Day) - RIOT
 Triple T - ??? (Industry, Foolz Day) - TUNG
 
+# W01-W03 are proposed reference-only IDs for Air, Earth and Fire Warped monsters.
 # Z21 is the obsolete reference for S03; Z45 is unassigned. Do not reuse live IDs.

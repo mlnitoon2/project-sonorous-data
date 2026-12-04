@@ -1,6 +1,6 @@
 Sweetdreams Palace
 Status: Existing island (game island ID 2).
-Mixed island; listed monsters are from the current shop. S01 is shared, and S02 is shop-listed although its song is not present here.
+Type: Zapping island. Listed monsters are from the current shop. S01 is shared, and S02 is shop-listed although its song is not present here.
 
 Doubles:
 Orglyn - Pipe Organ (Air, Earth) - AC

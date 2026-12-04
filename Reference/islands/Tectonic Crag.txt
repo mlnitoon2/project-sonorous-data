@@ -32,7 +32,7 @@ Vyrdiit - Oboe (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
-TBD (no confirmed monster ID).
+W02 - ??? (Warped Earth) - W02
 
 Seasonals:
 S13 - ??? (Tectonic Crag) - S13
