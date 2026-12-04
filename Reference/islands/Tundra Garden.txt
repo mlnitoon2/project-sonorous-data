@@ -8,7 +8,7 @@ Flocket - Choir (Air) - A
 Sappot - Vocal (Plant) - B
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
+BomArr - Vocal (Cold) - E
 
 Doubles:
 TuBoogul - ??? (Air, Plant) - AB

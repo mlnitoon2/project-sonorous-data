@@ -6,7 +6,7 @@ Singles:
 Flocket - Choir (Air) - A
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Water) - D
-BomArr - ??? (Cold) - E
+BomArr - Vocal (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
 
 Doubles:
@@ -14,7 +14,7 @@ Wamphyb - Vocal (Earth, Water) - CD
 CE - ??? (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
 Mawrus - Vocal (Water, Cold) - DE
-WaaVox - ??? (Water, Key) - DF
+WaaVox - Otamatone (Water, Key) - DF
 Poeq - ??? (Cold, Key) - EF
 
 Triples:
