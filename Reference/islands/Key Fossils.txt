@@ -1,0 +1,43 @@
+Key Fossils
+Status: Planned; early 2027 (proposed, exact release date TBD).
+Type: Elemental Zapping Quad Island.
+Elements: BCEF (Plant, Earth, Cold, Key).
+Monsters are revived from fossils by zapping eggs instead of conventional breeding. Egg requirements and wave schedule TBD.
+
+Singles:
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+BomArr - Vocal (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+
+Doubles:
+Arackuotair - Ukulele (Plant, Earth) - BC
+BE - ??? (Plant, Cold) - BE
+Hoodwinkz - ??? (Plant, Key) - BF
+CE - ??? (Earth, Cold) - CE
+Bopell - Bells (Earth, Key) - CF
+Poeq - ??? (Cold, Key) - EF
+
+Triples:
+BCE - ??? (Plant, Earth, Cold) - BCE
+BCF - ??? (Plant, Earth, Key) - BCF
+BEF - ??? (Plant, Cold, Key) - BEF
+Taikor - ??? (Earth, Cold, Key) - CEF
+
+Quads:
+BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
+
+Chromatics:
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Vyrdiit - Oboe (Chromatic Plant) - P04
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Chromakey - ??? (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+S20 - ??? (Key Fossils) - S20
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK
