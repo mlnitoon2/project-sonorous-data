@@ -1,0 +1,44 @@
+Forgotten Arcane (90 BPM, Scary and mysterious feeling, ~3 minutes long):
+
+Singles:
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+Lockrock - Drum & Cymbals (Key) - F
+Flohr-Tri - Clock ticking (Forgotten) - Z04
+Blank Monster - Droning Bass (Blank) - BLANK
+
+Doubles:
+Wamphyb - Vocal (Earth, Water) - CD
+Bopell - Bells (Earth, Key) - CF
+WaaVox - Otamatone (Water, Key) - DF
+Z46 - Double Bass (Earth, Forgotten) - Z46
+Z47 - Babendil (Water, Forgotten) - Z47
+Flohr-Sevin - Vocal (Key, Forgotten) - Z48
+
+Triples:
+SynchLock - Synth (Earth, Water, Key) - CDF
+Z49 - Geiger Counter (Earth, Water, Forgotten) - Z49
+Z50 - Metronome (Earth, Key, Forgotten) - Z50
+Z51 - Vibraslap (Water, Key, Forgotten) - Z51
+
+Quad:
+Z52 - Pyrophone (Earth, Water, Key, Forgotten) - Z52
+
+Chromatics:
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Fruicca - Cuica (Chromatic Water) - P01
+Boxter - Calliope (Chromatic Forgotten) - Z19
+Chromakey - ??? (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+Z53 - Church Bells (Warped Forgotten) - Z53
+
+Extra monsters you can teleport here:
+Flohr-Uon - Electric Guitar (Freeze, Masked, Industry, Forgotten) - Z15
+Flohr-Too - Crash Cymbal (Freeze, Industry, Forgotten) - Z11
+
+Seasonals:
+S10 - ??? (Forgotten Arcane) - S10
+
+Notes: DF uses the current name WaaVox; Otamatone was listed for the earlier Otama concept. Z48 for Flohr-Sevin is inferred from the unused slot between Z47 and Z49. Chromakey is a proposed counterpart; Mecalido is Warped Key, not Chromatic Key.

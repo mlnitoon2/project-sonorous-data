@@ -1,0 +1,30 @@
+Fire Oasis
+Historical island plan; current release date not confirmed.
+Elements: ADEH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+H - Vocal (Fire) - H
+
+Doubles:
+Sichord - Harpsichord (Air, Water) - AD
+AE - Vocal (Air, Cold) - AE
+AH - Vocal (Air, Fire) - AH
+Mawrus - Vocal (Water, Cold) - DE
+Autotuna - ??? (Water, Fire) - DH
+EH - ??? (Cold, Fire) - EH
+
+Triples:
+ADE - ??? (Air, Water, Cold) - ADE
+ADH - ??? (Air, Water, Fire) - ADH
+AEH - ??? (Air, Cold, Fire) - AEH
+DEH - ??? (Water, Cold, Fire) - DEH
+
+Quads:
+ADEH - ??? (Air, Water, Cold, Fire) - ADEH
+
+Seasonals:
+S22 - ??? (Fire Oasis) - S22

@@ -1,0 +1,42 @@
+Key Island
+Status: Existing island (game island ID 4).
+Current compiler/shop roster is CDEF.
+
+Singles:
+Flocket - Choir (Air) - A
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+
+Doubles:
+Wamphyb - Vocal (Earth, Water) - CD
+CE - ??? (Earth, Cold) - CE
+Bopell - Bells (Earth, Key) - CF
+Mawrus - Vocal (Water, Cold) - DE
+WaaVox - ??? (Water, Key) - DF
+Poeq - ??? (Cold, Key) - EF
+
+Triples:
+Construkt'i - ??? (Earth, Water, Cold) - CDE
+SynchLock - Synth (Earth, Water, Key) - CDF
+Taikor - ??? (Earth, Cold, Key) - CEF
+Bouldin - Whistle (Water, Cold, Key) - DEF
+
+Quads:
+Didgeridoo - Didgeridoo (Earth, Water, Cold, Key) - CDEF
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+QlariQ’ill - Clarinet (Chromatic Earth) - P02
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Chromakey - ??? (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+Mourngle - Vocal (Screaming) (Key Island) - S02
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

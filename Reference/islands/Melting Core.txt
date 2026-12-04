@@ -1,0 +1,30 @@
+Melting Core
+Historical island plan; current release date not confirmed.
+Elements: ACEH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+oOdu - Djembe (Earth) - C
+BomArr - ??? (Cold) - E
+H - Vocal (Fire) - H
+
+Doubles:
+Orglyn - Pipe Organ (Air, Earth) - AC
+AE - Vocal (Air, Cold) - AE
+AH - Vocal (Air, Fire) - AH
+CE - ??? (Earth, Cold) - CE
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+EH - ??? (Cold, Fire) - EH
+
+Triples:
+ACE - ??? (Air, Earth, Cold) - ACE
+ACH - Flugelhorn (Air, Earth, Fire) - ACH
+AEH - ??? (Air, Cold, Fire) - AEH
+CEH - ??? (Earth, Cold, Fire) - CEH
+
+Quads:
+ACEH - ??? (Air, Earth, Cold, Fire) - ACEH
+
+Seasonals:
+S21 - ??? (Melting Core) - S21

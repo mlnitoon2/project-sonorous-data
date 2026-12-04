@@ -1,0 +1,3 @@
+Island reference files
+
+Existing islands use updates/1.3.2 island and monster data. Expansion plans preserve their original instrumentation and Z IDs. Historical/planned elemental combinations are planning references, not live roster claims. S05-S22 are proposed reference IDs; S01-S04 match game data. No Warped Mangrove or Blank Island seasonal. Developers Playground is admin-only and has no assigned seasonal. The old Jewel Paradise/Clover Isle element assignments differ from current data. Tectonic Crag's element combination is TBD. Z48 is inferred for Flohr-Sevin; Z45 remains unassigned. Z21 was an outdated factory seasonal reference; the actual ID is S03. Existing runtime files are unchanged.

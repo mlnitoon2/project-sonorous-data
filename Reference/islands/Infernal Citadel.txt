@@ -1,0 +1,48 @@
+Infernal Citadel
+Original quint island; return date not confirmed.
+Elements: ABCDH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+H - Vocal (Fire) - H
+
+Doubles:
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+Sichord - Harpsichord (Air, Water) - AD
+AH - Vocal (Air, Fire) - AH
+Arackuotair - Ukulele (Plant, Earth) - BC
+Sprimba - Percussion (Plant, Water) - BD
+BH - Cajón (Plant, Fire) - BH
+Wamphyb - Vocal (Earth, Water) - CD
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+Autotuna - ??? (Water, Fire) - DH
+
+Triples:
+Plandreef - ??? (Air, Plant, Earth) - ABC
+Pluckdae - ??? (Air, Plant, Water) - ABD
+ABH - ??? (Air, Plant, Fire) - ABH
+Errnst - ??? (Air, Earth, Water) - ACD
+ACH - Flugelhorn (Air, Earth, Fire) - ACH
+ADH - ??? (Air, Water, Fire) - ADH
+Tambrello - ??? (Plant, Earth, Water) - BCD
+BCH - Muted Tuba (Plant, Earth, Fire) - BCH
+BDH - ??? (Plant, Water, Fire) - BDH
+CDH - ??? (Earth, Water, Fire) - CDH
+
+Quads:
+Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
+ABDH - ??? (Air, Plant, Water, Fire) - ABDH
+ACDH - ??? (Air, Earth, Water, Fire) - ACDH
+BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
+
+Quints:
+ABCDH - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+
+Seasonals:
+S16 - ??? (Infernal Citadel) - S16

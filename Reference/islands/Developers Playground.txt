@@ -1,0 +1,12 @@
+Developers Playground
+Status: Admin-only prototype (game island ID 6).
+Admin-only island; no seasonal assigned.
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK
+Fluttershy - ??? (Kindness) - PONY1
+Applejack - ??? (Honesty) - PONY2
+Rarity - ??? (Generosity) - PONY3
+Pinkie Pie - ??? (Laughter) - PONY4
+Rainbow Dash - ??? (Loyalty) - PONY5
+Twilight Sparkle - ??? (Magic) - PONY6

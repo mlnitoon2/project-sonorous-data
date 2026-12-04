@@ -1,0 +1,30 @@
+Fiery Atoll
+Roadmap: February 2, 2029. Earlier name: Ember Atoll.
+Elements: CDEH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+H - Vocal (Fire) - H
+
+Doubles:
+Wamphyb - Vocal (Earth, Water) - CD
+CE - ??? (Earth, Cold) - CE
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+Mawrus - Vocal (Water, Cold) - DE
+Autotuna - ??? (Water, Fire) - DH
+EH - ??? (Cold, Fire) - EH
+
+Triples:
+Construkt'i - ??? (Earth, Water, Cold) - CDE
+CDH - ??? (Earth, Water, Fire) - CDH
+CEH - ??? (Earth, Cold, Fire) - CEH
+DEH - ??? (Water, Cold, Fire) - DEH
+
+Quads:
+CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
+
+Seasonals:
+Tiki-Tiki - Lava Sloshing (Fiery Atoll) - S12

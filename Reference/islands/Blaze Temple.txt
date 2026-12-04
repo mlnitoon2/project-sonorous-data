@@ -1,0 +1,48 @@
+Blaze Temple
+Original quint island; return date not confirmed.
+Elements: ABCEH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+BomArr - ??? (Cold) - E
+H - Vocal (Fire) - H
+
+Doubles:
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+AE - Vocal (Air, Cold) - AE
+AH - Vocal (Air, Fire) - AH
+Arackuotair - Ukulele (Plant, Earth) - BC
+BE - ??? (Plant, Cold) - BE
+BH - Cajón (Plant, Fire) - BH
+CE - ??? (Earth, Cold) - CE
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+EH - ??? (Cold, Fire) - EH
+
+Triples:
+Plandreef - ??? (Air, Plant, Earth) - ABC
+ABE - ??? (Air, Plant, Cold) - ABE
+ABH - ??? (Air, Plant, Fire) - ABH
+ACE - ??? (Air, Earth, Cold) - ACE
+ACH - Flugelhorn (Air, Earth, Fire) - ACH
+AEH - ??? (Air, Cold, Fire) - AEH
+BCE - ??? (Plant, Earth, Cold) - BCE
+BCH - Muted Tuba (Plant, Earth, Fire) - BCH
+BEH - ??? (Plant, Cold, Fire) - BEH
+CEH - ??? (Earth, Cold, Fire) - CEH
+
+Quads:
+ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
+ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
+ABEH - ??? (Air, Plant, Cold, Fire) - ABEH
+ACEH - ??? (Air, Earth, Cold, Fire) - ACEH
+BCEH - ??? (Plant, Earth, Cold, Fire) - BCEH
+
+Quints:
+ABCEH - ??? (Air, Plant, Earth, Cold, Fire) - ABCEH
+
+Seasonals:
+S15 - ??? (Blaze Temple) - S15

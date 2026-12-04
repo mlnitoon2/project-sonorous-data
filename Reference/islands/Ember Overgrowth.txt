@@ -1,0 +1,48 @@
+Ember Overgrowth
+Original quint island; return date not confirmed.
+Elements: BCDEH
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+H - Vocal (Fire) - H
+
+Doubles:
+Arackuotair - Ukulele (Plant, Earth) - BC
+Sprimba - Percussion (Plant, Water) - BD
+BE - ??? (Plant, Cold) - BE
+BH - Cajón (Plant, Fire) - BH
+Wamphyb - Vocal (Earth, Water) - CD
+CE - ??? (Earth, Cold) - CE
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+Mawrus - Vocal (Water, Cold) - DE
+Autotuna - ??? (Water, Fire) - DH
+EH - ??? (Cold, Fire) - EH
+
+Triples:
+Tambrello - ??? (Plant, Earth, Water) - BCD
+BCE - ??? (Plant, Earth, Cold) - BCE
+BCH - Muted Tuba (Plant, Earth, Fire) - BCH
+BDE - ??? (Plant, Water, Cold) - BDE
+BDH - ??? (Plant, Water, Fire) - BDH
+BEH - ??? (Plant, Cold, Fire) - BEH
+Construkt'i - ??? (Earth, Water, Cold) - CDE
+CDH - ??? (Earth, Water, Fire) - CDH
+CEH - ??? (Earth, Cold, Fire) - CEH
+DEH - ??? (Water, Cold, Fire) - DEH
+
+Quads:
+Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
+BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
+BCEH - ??? (Plant, Earth, Cold, Fire) - BCEH
+BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
+CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
+
+Quints:
+BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
+
+Seasonals:
+S18 - ??? (Ember Overgrowth) - S18

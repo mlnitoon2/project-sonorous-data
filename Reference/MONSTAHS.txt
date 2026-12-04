@@ -131,3 +131,7 @@ S15 - ??? (Blaze Temple) - S15
 S16 - ??? (Infernal Citadel) - S16
 S17 - ??? (Pyro Aqua) - S17
 S18 - ??? (Ember Overgrowth) - S18
+S19 - ??? (Fire Haven) - S19
+S20 - ??? (Mushfire Gloop) - S20
+S21 - ??? (Melting Core) - S21
+S22 - ??? (Fire Oasis) - S22

@@ -1,0 +1,31 @@
+Soft Island
+Status: Existing island (game island ID 3).
+Current shop/teleport roster plus planned seasonal.
+
+Singles:
+Flocket - Choir (Air) - A
+
+Doubles:
+Orglyn - Pipe Organ (Air, Earth) - AC
+Sichord - Harpsichord (Air, Water) - AD
+
+Triples:
+Plandreef - ??? (Air, Plant, Earth) - ABC
+
+Quads:
+Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+Didgeridoo - Didgeridoo (Earth, Water, Cold, Key) - CDEF
+
+Chromatics:
+Triturtoud - E-Piano (Chromatic Air) - P03
+Vyrdiit - Oboe (Chromatic Plant) - P04
+
+Warped:
+Twachinid - ??? (Warped Plant) - G
+
+Seasonals:
+Cumulopipe - Bagpipes (Soft Island) - S05
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK
+Stinging Strings - ??? (Blank) - MM03

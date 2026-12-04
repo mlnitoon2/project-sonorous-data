@@ -1,0 +1,30 @@
+Ice Cave
+Roadmap: December 29, 2028.
+Elements: ABDE
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+
+Doubles:
+TuBoogul - ??? (Air, Plant) - AB
+Sichord - Harpsichord (Air, Water) - AD
+AE - Vocal (Air, Cold) - AE
+Sprimba - Percussion (Plant, Water) - BD
+BE - ??? (Plant, Cold) - BE
+Mawrus - Vocal (Water, Cold) - DE
+
+Triples:
+Pluckdae - ??? (Air, Plant, Water) - ABD
+ABE - ??? (Air, Plant, Cold) - ABE
+ADE - ??? (Air, Water, Cold) - ADE
+BDE - ??? (Plant, Water, Cold) - BDE
+
+Quads:
+ABDE - ??? (Air, Plant, Water, Cold) - ABDE
+
+Seasonals:
+Stalagavive - Snow Crushing (Ice Cave) - S11

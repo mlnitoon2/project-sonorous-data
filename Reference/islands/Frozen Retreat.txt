@@ -1,0 +1,37 @@
+Frozen Retreat (100 BPM, Calm feeling ~3 minutes long):
+
+Singles:
+Flocket - Choir (Air) - A
+Dewdish - Vocal (Water) - D
+BomArr - Vocal (Cold) - E
+P'opsiccelle - Jingle Bells (Freeze) - Z02
+Blank Monster - Droning Bass (Blank) - BLANK
+
+Doubles:
+Sichord - Harpsichord (Air, Water) - AD
+AE - Vocal (Air, Cold) - AE
+Mawrus - Vocal (Water, Cold) - DE
+Z30 - Woodblock (Air, Freeze) - Z30
+Z31 - Triangle (Water, Freeze) - Z31
+Z32 - Stylophone (Cold, Freeze) - Z32
+
+Triples:
+ADE - ??? (Air, Water, Cold) - ADE
+Z33 - Vocal (Air, Water, Freeze) - Z33
+Z34 - Glockenspiel (Water, Cold, Freeze) - Z34
+Z35 - Wolf howling vocal (Air, Cold, Freeze) - Z35
+
+Quad:
+Z36 - Vocal (Air, Water, Cold, Freeze) - Z36
+
+Chromatics:
+Triturtoud - E-Piano (Chromatic Air) - P03
+Fruicca - Cuica (Chromatic Water) - P01
+Chromacold - Glass Harmonica (Chromatic Cold) - P05
+SipliccTuch ST4-750U - Ondes Martenot (Chromatic Freeze) - Z16
+
+Warped:
+Z37 - Cello (Warped Freeze) - Z37
+
+Seasonals:
+Frird - Bell (Frozen Retreat) - S08

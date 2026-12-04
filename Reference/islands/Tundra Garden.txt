@@ -1,0 +1,48 @@
+Tundra Garden
+Original quint island; return date not confirmed.
+Elements: ABCDE
+Roster: elemental combinations only; individual inclusion is a planning reference, not confirmed game data.
+
+Singles:
+Flocket - Choir (Air) - A
+Sappot - Vocal (Plant) - B
+oOdu - Djembe (Earth) - C
+Dewdish - Vocal (Water) - D
+BomArr - ??? (Cold) - E
+
+Doubles:
+TuBoogul - ??? (Air, Plant) - AB
+Orglyn - Pipe Organ (Air, Earth) - AC
+Sichord - Harpsichord (Air, Water) - AD
+AE - Vocal (Air, Cold) - AE
+Arackuotair - Ukulele (Plant, Earth) - BC
+Sprimba - Percussion (Plant, Water) - BD
+BE - ??? (Plant, Cold) - BE
+Wamphyb - Vocal (Earth, Water) - CD
+CE - ??? (Earth, Cold) - CE
+Mawrus - Vocal (Water, Cold) - DE
+
+Triples:
+Plandreef - ??? (Air, Plant, Earth) - ABC
+Pluckdae - ??? (Air, Plant, Water) - ABD
+ABE - ??? (Air, Plant, Cold) - ABE
+Errnst - ??? (Air, Earth, Water) - ACD
+ACE - ??? (Air, Earth, Cold) - ACE
+ADE - ??? (Air, Water, Cold) - ADE
+Tambrello - ??? (Plant, Earth, Water) - BCD
+BCE - ??? (Plant, Earth, Cold) - BCE
+BDE - ??? (Plant, Water, Cold) - BDE
+Construkt'i - ??? (Earth, Water, Cold) - CDE
+
+Quads:
+Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
+ABDE - ??? (Air, Plant, Water, Cold) - ABDE
+ACDE - ??? (Air, Earth, Water, Cold) - ACDE
+Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
+
+Quints:
+ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
+
+Seasonals:
+S14 - ??? (Tundra Garden) - S14
