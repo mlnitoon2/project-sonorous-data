@@ -1,74 +1,74 @@
 Singles:
-Flocket - Choir (Air) - A
-Sappot - Vocal (Plant) - B
+Flocket - Choir VST (Air) - A
+Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-Dewdish - Vocal (Water) - D
-BomArr - Vocal (Cold) - E
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
-H - Vocal (Fire) - H
+H - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
-TuBoogul - ??? (Air, Plant) - AB
+TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
 AE - Vocal (Air, Cold) - AE
-Burmarrow - ??? (Air, Key) - AF
+Burmarrow - Harp (Air, Key) - AF
 AH - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
-Sprimba - Percussion (Plant, Water) - BD
+Sprimba - Marimba (Plant, Water) - BD
 BE - ??? (Plant, Cold) - BE
-Hoodwinkz - ??? (Plant, Key) - BF
+Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
 BH - Cajón (Plant, Fire) - BH
-Wamphyb - Vocal (Earth, Water) - CD
-CE - ??? (Earth, Cold) - CE
+Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
+CE - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
-Mawrus - Vocal (Water, Cold) - DE
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 WaaVox - Otamatone (Water, Key) - DF
-Autotuna - ??? (Water, Fire) - DH
-Poeq - ??? (Cold, Key) - EF
+Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
+Poeq - Piano (Cold, Key) - EF
 EH - ??? (Cold, Fire) - EH
 FH - ??? (Key, Fire) - FH
 
 Triples:
-Plandreef - ??? (Air, Plant, Earth) - ABC
-Pluckdae - ??? (Air, Plant, Water) - ABD
+Plandreef - Oboe (Air, Plant, Earth) - ABC
+Pluckdae - Pizzicato (Air, Plant, Water) - ABD
 ABE - ??? (Air, Plant, Cold) - ABE
 ABF - ??? (Air, Plant, Key) - ABF
 ABH - ??? (Air, Plant, Fire) - ABH
-Errnst - ??? (Air, Earth, Water) - ACD
+Errnst - Maracas (Air, Earth, Water) - ACD
 ACE - ??? (Air, Earth, Cold) - ACE
-Yaţay'a - ??? (Air, Earth, Key) - ACF
+Yaţay'a - Vocal (Like Peckidna) (Air, Earth, Key) - ACF
 ACH - Flugelhorn (Air, Earth, Fire) - ACH
 ADE - ??? (Air, Water, Cold) - ADE
-Clackire - ??? (Air, Water, Key) - ADF
+Clackire - Rhythm bone (Air, Water, Key) - ADF
 ADH - ??? (Air, Water, Fire) - ADH
 AEF - ??? (Air, Cold, Key) - AEF
 AEH - ??? (Air, Cold, Fire) - AEH
 AFH - ??? (Air, Key, Fire) - AFH
-Tambrello - ??? (Plant, Earth, Water) - BCD
+Tambrello - Cymbals (Plant, Earth, Water) - BCD
 BCE - ??? (Plant, Earth, Cold) - BCE
 BCF - ??? (Plant, Earth, Key) - BCF
 BCH - Muted Tuba (Plant, Earth, Fire) - BCH
 BDE - ??? (Plant, Water, Cold) - BDE
-Gawtwurm - ??? (Plant, Water, Key) - BDF
+Gawtwurm - Synthesized muted electric guitar (Plant, Water, Key) - BDF
 BDH - ??? (Plant, Water, Fire) - BDH
 BEF - ??? (Plant, Cold, Key) - BEF
 BEH - ??? (Plant, Cold, Fire) - BEH
 BFH - ??? (Plant, Key, Fire) - BFH
-Construkt'i - ??? (Earth, Water, Cold) - CDE
+Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 SynchLock - Synth (Earth, Water, Key) - CDF
 CDH - ??? (Earth, Water, Fire) - CDH
-Taikor - ??? (Earth, Cold, Key) - CEF
+Taikor - Taiko drum (Earth, Cold, Key) - CEF
 CEH - ??? (Earth, Cold, Fire) - CEH
 CFH - ??? (Earth, Key, Fire) - CFH
-Bouldin - Whistle (Water, Cold, Key) - DEF
+Bouldin - Flute (Water, Cold, Key) - DEF
 DEH - ??? (Water, Cold, Fire) - DEH
 DFH - ??? (Water, Key, Fire) - DFH
 EFH - ??? (Cold, Key, Fire) - EFH
 
 Quads:
-Tapp'osquid - ??? (Air, Plant, Earth, Water) - ABCD
+Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
 ABCF - ??? (Air, Plant, Earth, Key) - ABCF
 ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
@@ -88,7 +88,7 @@ ADEF - ??? (Air, Water, Cold, Key) - ADEF
 ADEH - ??? (Air, Water, Cold, Fire) - ADEH
 ADFH - ??? (Air, Water, Key, Fire) - ADFH
 AEFH - ??? (Air, Cold, Key, Fire) - AEFH
-Wrure - ??? (Plant, Earth, Water, Cold) - BCDE
+Wrure - Distorted vocal synthesizer (Plant, Earth, Water, Cold) - BCDE
 BCDF - ??? (Plant, Earth, Water, Key) - BCDF
 BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
 BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
@@ -98,7 +98,7 @@ BDEF - ??? (Plant, Water, Cold, Key) - BDEF
 BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
 BDFH - ??? (Plant, Water, Key, Fire) - BDFH
 BEFH - ??? (Plant, Cold, Key, Fire) - BEFH
-Didgeridoo - Didgeridoo (Earth, Water, Cold, Key) - CDEF
+Didgeridoo - take a wild guess man (Earth, Water, Cold, Key) - CDEF
 CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
 CDFH - ??? (Earth, Water, Key, Fire) - CDFH
 CEFH - ??? (Earth, Cold, Key, Fire) - CEFH
@@ -116,16 +116,16 @@ Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ’ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
-Vyrdiit - Oboe (Chromatic Plant) - P04
+Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 Chromakey - ??? (Chromatic Key) - P06
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:
-Twachinid - ??? (Warped Plant) - G
-Shado'Pup eh-tree - ??? (Warped Cold) - I
+Twachinid - Electronic keyboard (Warped Plant) - G
+Shado'Pup eh-tree - Vocal (Like Pentumbra) (Warped Cold) - I
 Melasquido - ??? (Warped Cold, Warped Water) - IJ
-Diamond Lights - ??? (Warped Water) - J
+Diamond Lights - Music box (like Fluoress) (Warped Water) - J
 Mecalido - Melodica (Warped Key) - K
 W01 - ??? (Warped Air) - W01
 W02 - ??? (Warped Earth) - W02
