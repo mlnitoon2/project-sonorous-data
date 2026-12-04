@@ -1,0 +1,135 @@
+Singles:
+A - ??? (Air) - A
+B - ??? (Plant) - B
+C - ??? (Earth) - C
+D - ??? (Water) - D
+E - ??? (Cold) - E
+F - ??? (Key) - F
+H - ??? (Fire) - H
+
+Doubles:
+AB - ??? (Air, Plant) - AB
+AC - ??? (Air, Earth) - AC
+AD - ??? (Air, Water) - AD
+AE - ??? (Air, Cold) - AE
+AF - ??? (Air, Key) - AF
+AH - ??? (Air, Fire) - AH
+BC - ??? (Plant, Earth) - BC
+BD - ??? (Plant, Water) - BD
+BE - ??? (Plant, Cold) - BE
+BF - ??? (Plant, Key) - BF
+BH - ??? (Plant, Fire) - BH
+CD - ??? (Earth, Water) - CD
+CE - ??? (Earth, Cold) - CE
+CF - ??? (Earth, Key) - CF
+CH - ??? (Earth, Fire) - CH
+DE - ??? (Water, Cold) - DE
+DF - ??? (Water, Key) - DF
+DH - ??? (Water, Fire) - DH
+EF - ??? (Cold, Key) - EF
+EH - ??? (Cold, Fire) - EH
+FH - ??? (Key, Fire) - FH
+
+Triples:
+ABC - ??? (Air, Plant, Earth) - ABC
+ABD - ??? (Air, Plant, Water) - ABD
+ABE - ??? (Air, Plant, Cold) - ABE
+ABF - ??? (Air, Plant, Key) - ABF
+ABH - ??? (Air, Plant, Fire) - ABH
+ACD - ??? (Air, Earth, Water) - ACD
+ACE - ??? (Air, Earth, Cold) - ACE
+ACF - ??? (Air, Earth, Key) - ACF
+ACH - ??? (Air, Earth, Fire) - ACH
+ADE - ??? (Air, Water, Cold) - ADE
+ADF - ??? (Air, Water, Key) - ADF
+ADH - ??? (Air, Water, Fire) - ADH
+AEF - ??? (Air, Cold, Key) - AEF
+AEH - ??? (Air, Cold, Fire) - AEH
+AFH - ??? (Air, Key, Fire) - AFH
+BCD - ??? (Plant, Earth, Water) - BCD
+BCE - ??? (Plant, Earth, Cold) - BCE
+BCF - ??? (Plant, Earth, Key) - BCF
+BCH - ??? (Plant, Earth, Fire) - BCH
+BDE - ??? (Plant, Water, Cold) - BDE
+BDF - ??? (Plant, Water, Key) - BDF
+BDH - ??? (Plant, Water, Fire) - BDH
+BEF - ??? (Plant, Cold, Key) - BEF
+BEH - ??? (Plant, Cold, Fire) - BEH
+BFH - ??? (Plant, Key, Fire) - BFH
+CDE - ??? (Earth, Water, Cold) - CDE
+CDF - ??? (Earth, Water, Key) - CDF
+CDH - ??? (Earth, Water, Fire) - CDH
+CEF - ??? (Earth, Cold, Key) - CEF
+CEH - ??? (Earth, Cold, Fire) - CEH
+CFH - ??? (Earth, Key, Fire) - CFH
+DEF - ??? (Water, Cold, Key) - DEF
+DEH - ??? (Water, Cold, Fire) - DEH
+DFH - ??? (Water, Key, Fire) - DFH
+EFH - ??? (Cold, Key, Fire) - EFH
+
+Quads:
+ABCD - ??? (Air, Plant, Earth, Water) - ABCD
+ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
+ABCF - ??? (Air, Plant, Earth, Key) - ABCF
+ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
+ABDE - ??? (Air, Plant, Water, Cold) - ABDE
+ABDF - ??? (Air, Plant, Water, Key) - ABDF
+ABDH - ??? (Air, Plant, Water, Fire) - ABDH
+ABEF - ??? (Air, Plant, Cold, Key) - ABEF
+ABEH - ??? (Air, Plant, Cold, Fire) - ABEH
+ABFH - ??? (Air, Plant, Key, Fire) - ABFH
+ACDE - ??? (Air, Earth, Water, Cold) - ACDE
+ACDF - ??? (Air, Earth, Water, Key) - ACDF
+ACDH - ??? (Air, Earth, Water, Fire) - ACDH
+ACEF - ??? (Air, Earth, Cold, Key) - ACEF
+ACEH - ??? (Air, Earth, Cold, Fire) - ACEH
+ACFH - ??? (Air, Earth, Key, Fire) - ACFH
+ADEF - ??? (Air, Water, Cold, Key) - ADEF
+ADEH - ??? (Air, Water, Cold, Fire) - ADEH
+ADFH - ??? (Air, Water, Key, Fire) - ADFH
+AEFH - ??? (Air, Cold, Key, Fire) - AEFH
+BCDE - ??? (Plant, Earth, Water, Cold) - BCDE
+BCDF - ??? (Plant, Earth, Water, Key) - BCDF
+BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
+BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
+BCEH - ??? (Plant, Earth, Cold, Fire) - BCEH
+BCFH - ??? (Plant, Earth, Key, Fire) - BCFH
+BDEF - ??? (Plant, Water, Cold, Key) - BDEF
+BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
+BDFH - ??? (Plant, Water, Key, Fire) - BDFH
+BEFH - ??? (Plant, Cold, Key, Fire) - BEFH
+CDEF - ??? (Earth, Water, Cold, Key) - CDEF
+CDEH - ??? (Earth, Water, Cold, Fire) - CDEH
+CDFH - ??? (Earth, Water, Key, Fire) - CDFH
+CEFH - ??? (Earth, Cold, Key, Fire) - CEFH
+DEFH - ??? (Water, Cold, Key, Fire) - DEFH
+
+Quints:
+ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
+ABCDH - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+ABCEH - ??? (Air, Plant, Earth, Cold, Fire) - ABCEH
+ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
+ACDEH - ??? (Air, Earth, Water, Cold, Fire) - ACDEH
+BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
+
+Seasonals:
+S01 - ??? (Jewel Paradise) - S01
+S02 - ??? (Sweetdreams Palace) - S02
+S03 - ??? (Key Island) - S03
+S04 - ??? (Jehyre's Factory) - S04
+S05 - ??? (Soft Island) - S05
+S06 - ??? (Clover Island) - S06
+S07 - ??? (Masked Holm) - S07
+S08 - ??? (Frozen Retreat) - S08
+S09 - ??? (Industrial Enclave) - S09
+S10 - ??? (Forgotten Arcane) - S10
+S11 - ??? (Ice Cave) - S11
+S12 - ??? (Fiery Atoll) - S12
+S13 - ??? (Tectonic Crag) - S13
+S14 - ??? (Tundra Garden) - S14
+S15 - ??? (Blaze Temple) - S15
+S16 - ??? (Infernal Citadel) - S16
+S17 - ??? (Pyro Aqua) - S17
+S18 - ??? (Ember Overgrowth) - S18
+S19 - ??? (Warped Mangrove) - S19
+S20 - ??? (Blank Island) - S20
