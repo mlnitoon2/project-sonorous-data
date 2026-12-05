@@ -16,7 +16,7 @@ Burmarrow - Harp (Air, Key) - AF
 fWhishL - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
 Flajón - Cajón (Plant, Fire) - BH
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
@@ -106,7 +106,7 @@ DEFH - ??? (Water, Cold, Key, Fire) - DEFH
 
 Quints:
 ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
-Scorchcode - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+Scorchcode - Vocal (Like Candelavra) (Air, Plant, Earth, Water, Fire) - ABCDH
 ABCEH - ??? (Air, Plant, Earth, Cold, Fire) - ABCEH
 Kontravyn - Double bass (Air, Plant, Water, Cold, Fire) - ABDEH
 ACDEH - ??? (Air, Earth, Water, Cold, Fire) - ACDEH
@@ -114,11 +114,11 @@ BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
-Chromakey - ??? (Chromatic Key) - P06
+Chromakey - Ekpiri Rattle (Chromatic Key) - P06
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:
