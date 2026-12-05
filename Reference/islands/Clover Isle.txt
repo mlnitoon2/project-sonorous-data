@@ -29,7 +29,7 @@ Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
 Twachinid - Electronic keyboard (Warped Plant) - G

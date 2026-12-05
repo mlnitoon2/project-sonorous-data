@@ -27,7 +27,7 @@ Z36 - Vocal (Air, Water, Cold, Freeze) - Z36
 Chromatics:
 Triturtoud - E-Piano (Chromatic Air) - P03
 Fruicca - Cuica (Chromatic Water) - P01
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
 SipliccTuch ST4-750U - Ondes Martenot (Chromatic Freeze) - Z16
 
 Warped:

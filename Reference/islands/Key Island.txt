@@ -29,8 +29,8 @@ Didgeridoo - take a wild guess man (Earth, Water, Cold, Key) - CDEF
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 QlariQ'ill - Clarinet (Chromatic Earth) - P02
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
-Chromakey - Ekpiri Rattle (Chromatic Key) - P06
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
 
 Warped:
 Mecalido - Melodica (Warped Key) - K

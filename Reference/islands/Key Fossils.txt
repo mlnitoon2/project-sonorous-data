@@ -30,8 +30,8 @@ Thornklav - Vocal (Plant, Earth, Cold, Key) - BCEF
 Chromatics:
 QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
-Chromakey - Ekpiri Rattle (Chromatic Key) - P06
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
 
 Warped:
 Mecalido - Melodica (Warped Key) - K

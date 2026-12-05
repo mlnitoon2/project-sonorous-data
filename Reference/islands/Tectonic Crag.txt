@@ -29,7 +29,7 @@ Chromatics:
 QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
 
 Warped:
 W02 - ??? (Warped Earth) - W02

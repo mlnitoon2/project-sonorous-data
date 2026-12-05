@@ -49,7 +49,7 @@ Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:

@@ -117,8 +117,8 @@ Fruicca - Cuica (Chromatic Water) - P01
 QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-Chromacold - Glass Harmonica (Chromatic Cold) - P05
-Chromakey - Ekpiri Rattle (Chromatic Key) - P06
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
 P07 - Bongos (Chromatic Fire) - P07
 
 Warped:
