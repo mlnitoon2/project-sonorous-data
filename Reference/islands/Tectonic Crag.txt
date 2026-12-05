@@ -13,7 +13,7 @@ TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Pengwing - Vocal (Air, Cold) - AE
 Arackuotair - Ukulele (Plant, Earth) - BC
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 DrUmMaizer - Drum (Earth, Cold) - CE
 
 Triples:
@@ -26,7 +26,7 @@ Quads:
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
 
 Chromatics:
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05

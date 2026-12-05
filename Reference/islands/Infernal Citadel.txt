@@ -43,11 +43,11 @@ ACDH - ??? (Air, Earth, Water, Fire) - ACDH
 BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
 
 Quints:
-Scorchcode - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+Scorchcode - Vocal (Like Candelavra) (Air, Plant, Earth, Water, Fire) - ABCDH
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 P07 - Bongos (Chromatic Fire) - P07

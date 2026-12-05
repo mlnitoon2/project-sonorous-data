@@ -18,7 +18,7 @@ Sichord - Harpsichord (Air, Water) - AD
 Pengwing - Vocal (Air, Cold) - AE
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
 DrUmMaizer - Drum (Earth, Cold) - CE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
@@ -47,7 +47,7 @@ ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05

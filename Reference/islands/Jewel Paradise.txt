@@ -27,7 +27,7 @@ Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 

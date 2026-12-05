@@ -13,7 +13,7 @@ TuBoogul - Bugle (Air, Plant) - AB
 Sichord - Harpsichord (Air, Water) - AD
 Pengwing - Vocal (Air, Cold) - AE
 Sprimba - Marimba (Plant, Water) - BD
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:

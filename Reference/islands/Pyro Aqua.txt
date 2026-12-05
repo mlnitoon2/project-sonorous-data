@@ -17,7 +17,7 @@ Sichord - Harpsichord (Air, Water) - AD
 Pengwing - Vocal (Air, Cold) - AE
 fWhishL - Vocal (Air, Fire) - AH
 Sprimba - Marimba (Plant, Water) - BD
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Flajón - Cajón (Plant, Fire) - BH
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 Autotuna - Vocal (Like Phangler) (Water, Fire) - DH

@@ -14,7 +14,7 @@ Scorchenade - Vocal (Like Kayna) (Fire) - H
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Flajón - Cajón (Plant, Fire) - BH
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
 DrUmMaizer - Drum (Earth, Cold) - CE
@@ -47,7 +47,7 @@ BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
 P07 - Bongos (Chromatic Fire) - P07

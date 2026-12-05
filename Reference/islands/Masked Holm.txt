@@ -26,7 +26,7 @@ Z28 - Pipe Organ mixed with Melodica (Plant, Earth, Fire, Masked) - Z28
 
 Chromatics:
 Vyrdiit - Bassoon (Chromatic Plant) - P04
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 P07 - Bongos (Chromatic Fire) - P07
 Noosre'Pter - Vocal (Chromatic Masked) - Z17
 

@@ -12,7 +12,7 @@ Lockrock - Drum & Cymbals (Key) - F
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
-FFlurryFFrost - ??? (Plant, Cold) - BE
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
 Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
 DrUmMaizer - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
@@ -28,10 +28,10 @@ Quads:
 Thornklav - Vocal (Plant, Earth, Cold, Key) - BCEF
 
 Chromatics:
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 Chromacold - Glass Harmonica (Chromatic Cold) - P05
-Chromakey - ??? (Chromatic Key) - P06
+Chromakey - Ekpiri Rattle (Chromatic Key) - P06
 
 Warped:
 Mecalido - Melodica (Warped Key) - K

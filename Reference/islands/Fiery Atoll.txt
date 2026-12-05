@@ -26,7 +26,7 @@ Quads:
 ABCH - ??? (Air, Plant, Earth, Fire) - ABCH
 
 Chromatics:
-QlariQ’ill - Clarinet (Chromatic Earth) - P02
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
 Triturtoud - E-Piano (Chromatic Air) - P03
 Vyrdiit - Bassoon (Chromatic Plant) - P04
 P07 - Bongos (Chromatic Fire) - P07
