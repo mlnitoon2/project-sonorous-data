@@ -5,65 +5,65 @@ oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Like Toe Jammer) (Water) - D
 BomArr - Vocal (Like Mammott) (Cold) - E
 Lockrock - Drum & Cymbals (Key) - F
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
-AE - Vocal (Air, Cold) - AE
+Pengwing - Vocal (Air, Cold) - AE
 Burmarrow - Harp (Air, Key) - AF
-AH - Vocal (Air, Fire) - AH
+fWhishL - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
+FFlurryFFrost - ??? (Plant, Cold) - BE
 Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
-BH - Cajón (Plant, Fire) - BH
+Flajón - Cajón (Plant, Fire) - BH
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 WaaVox - Otamatone (Water, Key) - DF
 Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
 Poeq - Piano (Cold, Key) - EF
-EH - ??? (Cold, Fire) - EH
-FH - ??? (Key, Fire) - FH
+Croast - Erhu (Cold, Fire) - EH
+Vyrknd - Tesla coil (Key, Fire) - FH
 
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
 Pluckdae - Pizzicato (Air, Plant, Water) - ABD
-ABE - ??? (Air, Plant, Cold) - ABE
+Boreadum - Timpani (Air, Plant, Cold) - ABE
 ABF - ??? (Air, Plant, Key) - ABF
-ABH - ??? (Air, Plant, Fire) - ABH
+Charrble - Vocal (like Baarb) (Air, Plant, Fire) - ABH
 Errnst - Maracas (Air, Earth, Water) - ACD
-ACE - ??? (Air, Earth, Cold) - ACE
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
 Yaţay'a - Vocal (Like Peckidna) (Air, Earth, Key) - ACF
-ACH - Flugelhorn (Air, Earth, Fire) - ACH
-ADE - ??? (Air, Water, Cold) - ADE
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
 Clackire - Rhythm bone (Air, Water, Key) - ADF
-ADH - ??? (Air, Water, Fire) - ADH
+Zephii - Vocal (like Whaddle) (Air, Water, Fire) - ADH
 AEF - ??? (Air, Cold, Key) - AEF
-AEH - ??? (Air, Cold, Fire) - AEH
+Vaprpluck - Domra (Air, Cold, Fire) - AEH
 AFH - ??? (Air, Key, Fire) - AFH
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
-BCE - ??? (Plant, Earth, Cold) - BCE
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
 BCF - ??? (Plant, Earth, Key) - BCF
-BCH - Muted Tuba (Plant, Earth, Fire) - BCH
-BDE - ??? (Plant, Water, Cold) - BDE
+Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
 Gawtwurm - Synthesized muted electric guitar (Plant, Water, Key) - BDF
-BDH - ??? (Plant, Water, Fire) - BDH
+Bamboe - Oboe (Plant, Water, Fire) - BDH
 BEF - ??? (Plant, Cold, Key) - BEF
-BEH - ??? (Plant, Cold, Fire) - BEH
+Flazzyrt - Brass (Plant, Cold, Fire) - BEH
 BFH - ??? (Plant, Key, Fire) - BFH
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 SynchLock - Synth (Earth, Water, Key) - CDF
-CDH - ??? (Earth, Water, Fire) - CDH
+Pachylava - Hum vocal (Earth, Water, Fire) - CDH
 Taikor - Taiko drum (Earth, Cold, Key) - CEF
-CEH - ??? (Earth, Cold, Fire) - CEH
+Carnolava - Synthesized drum kit (like Ziggurab) (Earth, Cold, Fire) - CEH
 CFH - ??? (Earth, Key, Fire) - CFH
 Bouldin - Flute (Water, Cold, Key) - DEF
-DEH - ??? (Water, Cold, Fire) - DEH
+Nadagua - Water gong (Water, Cold, Fire) - DEH
 DFH - ??? (Water, Key, Fire) - DFH
 EFH - ??? (Cold, Key, Fire) - EFH
 
@@ -91,7 +91,7 @@ AEFH - ??? (Air, Cold, Key, Fire) - AEFH
 Wrure - Distorted vocal synthesizer (Plant, Earth, Water, Cold) - BCDE
 BCDF - ??? (Plant, Earth, Water, Key) - BCDF
 BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
-BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
+Thornklav - Vocal (Plant, Earth, Cold, Key) - BCEF
 BCEH - ??? (Plant, Earth, Cold, Fire) - BCEH
 BCFH - ??? (Plant, Earth, Key, Fire) - BCFH
 BDEF - ??? (Plant, Water, Cold, Key) - BDEF
@@ -106,9 +106,9 @@ DEFH - ??? (Water, Cold, Key, Fire) - DEFH
 
 Quints:
 ABCDE - ??? (Air, Plant, Earth, Water, Cold) - ABCDE
-ABCDH - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+Scorchcode - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
 ABCEH - ??? (Air, Plant, Earth, Cold, Fire) - ABCEH
-ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
+Kontravyn - Double bass (Air, Plant, Water, Cold, Fire) - ABDEH
 ACDEH - ??? (Air, Earth, Water, Cold, Fire) - ACDEH
 BCDEH - ??? (Plant, Earth, Water, Cold, Fire) - BCDEH
 
