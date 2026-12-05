@@ -3,20 +3,20 @@ Industrial Enclave (180 BPM, Fast up-beat feeling, ~2 minutes long):
 Singles:
 Flocket - Choir VST (Air) - A
 oOdu - Djembe (Earth) - C
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 GeahrHeed - Ratchet (Industry) - Z03
 Blank Monster - Bass (Blank) - BLANK
 
 Doubles:
 Orglyn - Pipe Organ (Air, Earth) - AC
-AH - Vocal (Air, Fire) - AH
+fWhishL - Vocal (Air, Fire) - AH
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 Z38 - Hydraulic Piston (Air, Industry) - Z38
 Z39 - Drum Kit (Earth, Industry) - Z39
 Z40 - Sync-Lead Synth (Fire, Industry) - Z40
 
 Triples:
-ACH - Flugelhorn (Air, Earth, Fire) - ACH
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
 Z41 - Electric Guitar (Air, Earth, Industry) - Z41
 Z42 - Potion Bubbling (Air, Fire, Industry) - Z42
 Z43 - Acid Sizzling (Earth, Fire, Industry) - Z43

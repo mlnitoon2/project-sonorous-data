@@ -9,31 +9,31 @@ Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Like Toe Jammer) (Water) - D
 BomArr - Vocal (Like Mammott) (Cold) - E
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
-BH - Cajón (Plant, Fire) - BH
+FFlurryFFrost - ??? (Plant, Cold) - BE
+Flajón - Cajón (Plant, Fire) - BH
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
-EH - ??? (Cold, Fire) - EH
+Croast - Erhu (Cold, Fire) - EH
 
 Triples:
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
-BCE - ??? (Plant, Earth, Cold) - BCE
-BCH - Muted Tuba (Plant, Earth, Fire) - BCH
-BDE - ??? (Plant, Water, Cold) - BDE
-BDH - ??? (Plant, Water, Fire) - BDH
-BEH - ??? (Plant, Cold, Fire) - BEH
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
+Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
+Bamboe - Oboe (Plant, Water, Fire) - BDH
+Flazzyrt - Brass (Plant, Cold, Fire) - BEH
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
-CDH - ??? (Earth, Water, Fire) - CDH
-CEH - ??? (Earth, Cold, Fire) - CEH
-DEH - ??? (Water, Cold, Fire) - DEH
+Pachylava - Hum vocal (Earth, Water, Fire) - CDH
+Carnolava - Synthesized drum kit (like Ziggurab) (Earth, Cold, Fire) - CEH
+Nadagua - Water gong (Water, Cold, Fire) - DEH
 
 Quads:
 Wrure - Distorted vocal synthesizer (Plant, Earth, Water, Cold) - BCDE

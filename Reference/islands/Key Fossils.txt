@@ -12,20 +12,20 @@ Lockrock - Drum & Cymbals (Key) - F
 
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
-BE - ??? (Plant, Cold) - BE
+FFlurryFFrost - ??? (Plant, Cold) - BE
 Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Bopell - Bells (Earth, Key) - CF
 Poeq - Piano (Cold, Key) - EF
 
 Triples:
-BCE - ??? (Plant, Earth, Cold) - BCE
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
 BCF - ??? (Plant, Earth, Key) - BCF
 BEF - ??? (Plant, Cold, Key) - BEF
 Taikor - Taiko drum (Earth, Cold, Key) - CEF
 
 Quads:
-BCEF - ??? (Plant, Earth, Cold, Key) - BCEF
+Thornklav - Vocal (Plant, Earth, Cold, Key) - BCEF
 
 Chromatics:
 QlariQ’ill - Clarinet (Chromatic Earth) - P02

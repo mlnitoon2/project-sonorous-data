@@ -11,16 +11,16 @@ BomArr - Vocal (Like Mammott) (Cold) - E
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Sichord - Harpsichord (Air, Water) - AD
-AE - Vocal (Air, Cold) - AE
+Pengwing - Vocal (Air, Cold) - AE
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
+FFlurryFFrost - ??? (Plant, Cold) - BE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
 Pluckdae - Pizzicato (Air, Plant, Water) - ABD
-ABE - ??? (Air, Plant, Cold) - ABE
-ADE - ??? (Air, Water, Cold) - ADE
-BDE - ??? (Plant, Water, Cold) - BDE
+Boreadum - Timpani (Air, Plant, Cold) - ABE
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
 
 Quads:
 ABDE - ??? (Air, Plant, Water, Cold) - ABDE

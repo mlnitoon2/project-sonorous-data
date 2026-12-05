@@ -9,31 +9,31 @@ Flocket - Choir VST (Air) - A
 Sappot - Vocal (like Potbelly) (Plant) - B
 Dewdish - Vocal (Like Toe Jammer) (Water) - D
 BomArr - Vocal (Like Mammott) (Cold) - E
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Sichord - Harpsichord (Air, Water) - AD
-AE - Vocal (Air, Cold) - AE
-AH - Vocal (Air, Fire) - AH
+Pengwing - Vocal (Air, Cold) - AE
+fWhishL - Vocal (Air, Fire) - AH
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
-BH - Cajón (Plant, Fire) - BH
+FFlurryFFrost - ??? (Plant, Cold) - BE
+Flajón - Cajón (Plant, Fire) - BH
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
-EH - ??? (Cold, Fire) - EH
+Croast - Erhu (Cold, Fire) - EH
 
 Triples:
 Pluckdae - Pizzicato (Air, Plant, Water) - ABD
-ABE - ??? (Air, Plant, Cold) - ABE
-ABH - ??? (Air, Plant, Fire) - ABH
-ADE - ??? (Air, Water, Cold) - ADE
-ADH - ??? (Air, Water, Fire) - ADH
-AEH - ??? (Air, Cold, Fire) - AEH
-BDE - ??? (Plant, Water, Cold) - BDE
-BDH - ??? (Plant, Water, Fire) - BDH
-BEH - ??? (Plant, Cold, Fire) - BEH
-DEH - ??? (Water, Cold, Fire) - DEH
+Boreadum - Timpani (Air, Plant, Cold) - ABE
+Charrble - Vocal (like Baarb) (Air, Plant, Fire) - ABH
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
+Zephii - Vocal (like Whaddle) (Air, Water, Fire) - ADH
+Vaprpluck - Domra (Air, Cold, Fire) - AEH
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
+Bamboe - Oboe (Plant, Water, Fire) - BDH
+Flazzyrt - Brass (Plant, Cold, Fire) - BEH
+Nadagua - Water gong (Water, Cold, Fire) - DEH
 
 Quads:
 ABDE - ??? (Air, Plant, Water, Cold) - ABDE
@@ -43,7 +43,7 @@ ADEH - ??? (Air, Water, Cold, Fire) - ADEH
 BDEH - ??? (Plant, Water, Cold, Fire) - BDEH
 
 Quints:
-ABDEH - ??? (Air, Plant, Water, Cold, Fire) - ABDEH
+Kontravyn - Double bass (Air, Plant, Water, Cold, Fire) - ABDEH
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01

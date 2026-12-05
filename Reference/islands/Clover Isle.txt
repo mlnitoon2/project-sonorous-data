@@ -11,15 +11,15 @@ BomArr - Vocal (Like Mammott) (Cold) - E
 Doubles:
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
+FFlurryFFrost - ??? (Plant, Cold) - BE
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
-BCE - ??? (Plant, Earth, Cold) - BCE
-BDE - ??? (Plant, Water, Cold) - BDE
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:

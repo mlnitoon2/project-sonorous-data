@@ -15,24 +15,24 @@ Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
-AE - Vocal (Air, Cold) - AE
+Pengwing - Vocal (Air, Cold) - AE
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-BE - ??? (Plant, Cold) - BE
+FFlurryFFrost - ??? (Plant, Cold) - BE
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
 Pluckdae - Pizzicato (Air, Plant, Water) - ABD
-ABE - ??? (Air, Plant, Cold) - ABE
+Boreadum - Timpani (Air, Plant, Cold) - ABE
 Errnst - Maracas (Air, Earth, Water) - ACD
-ACE - ??? (Air, Earth, Cold) - ACE
-ADE - ??? (Air, Water, Cold) - ADE
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
-BCE - ??? (Plant, Earth, Cold) - BCE
-BDE - ??? (Plant, Water, Cold) - BDE
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:

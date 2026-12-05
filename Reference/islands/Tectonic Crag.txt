@@ -11,16 +11,16 @@ BomArr - Vocal (Like Mammott) (Cold) - E
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
-AE - Vocal (Air, Cold) - AE
+Pengwing - Vocal (Air, Cold) - AE
 Arackuotair - Ukulele (Plant, Earth) - BC
-BE - ??? (Plant, Cold) - BE
-CE - Drum (Earth, Cold) - CE
+FFlurryFFrost - ??? (Plant, Cold) - BE
+DrUmMaizer - Drum (Earth, Cold) - CE
 
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
-ABE - ??? (Air, Plant, Cold) - ABE
-ACE - ??? (Air, Earth, Cold) - ACE
-BCE - ??? (Plant, Earth, Cold) - BCE
+Boreadum - Timpani (Air, Plant, Cold) - ABE
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
 
 Quads:
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE

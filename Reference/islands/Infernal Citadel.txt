@@ -9,16 +9,16 @@ Flocket - Choir VST (Air) - A
 Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
 Dewdish - Vocal (Like Toe Jammer) (Water) - D
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
-AH - Vocal (Air, Fire) - AH
+fWhishL - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
 Sprimba - Marimba (Plant, Water) - BD
-BH - Cajón (Plant, Fire) - BH
+Flajón - Cajón (Plant, Fire) - BH
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
@@ -26,14 +26,14 @@ Autotuna - Vocal (Like Phangler) (Water, Fire) - DH
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
 Pluckdae - Pizzicato (Air, Plant, Water) - ABD
-ABH - ??? (Air, Plant, Fire) - ABH
+Charrble - Vocal (like Baarb) (Air, Plant, Fire) - ABH
 Errnst - Maracas (Air, Earth, Water) - ACD
-ACH - Flugelhorn (Air, Earth, Fire) - ACH
-ADH - ??? (Air, Water, Fire) - ADH
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
+Zephii - Vocal (like Whaddle) (Air, Water, Fire) - ADH
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
-BCH - Muted Tuba (Plant, Earth, Fire) - BCH
-BDH - ??? (Plant, Water, Fire) - BDH
-CDH - ??? (Earth, Water, Fire) - CDH
+Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
+Bamboe - Oboe (Plant, Water, Fire) - BDH
+Pachylava - Hum vocal (Earth, Water, Fire) - CDH
 
 Quads:
 Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD
@@ -43,7 +43,7 @@ ACDH - ??? (Air, Earth, Water, Fire) - ACDH
 BCDH - ??? (Plant, Earth, Water, Fire) - BCDH
 
 Quints:
-ABCDH - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
+Scorchcode - ??? (Air, Plant, Earth, Water, Fire) - ABCDH
 
 Chromatics:
 Fruicca - Cuica (Chromatic Water) - P01

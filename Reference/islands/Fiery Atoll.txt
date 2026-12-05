@@ -6,21 +6,21 @@ Singles:
 Flocket - Choir VST (Air) - A
 Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
-AH - Vocal (Air, Fire) - AH
+fWhishL - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
-BH - Cajón (Plant, Fire) - BH
+Flajón - Cajón (Plant, Fire) - BH
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
 
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
-ABH - ??? (Air, Plant, Fire) - ABH
-ACH - Flugelhorn (Air, Earth, Fire) - ACH
-BCH - Muted Tuba (Plant, Earth, Fire) - BCH
+Charrble - Vocal (like Baarb) (Air, Plant, Fire) - ABH
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
+Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
 
 Quads:
 ABCH - ??? (Air, Plant, Earth, Fire) - ABCH

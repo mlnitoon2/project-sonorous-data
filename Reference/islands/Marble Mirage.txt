@@ -11,15 +11,15 @@ BomArr - Vocal (Like Mammott) (Cold) - E
 Doubles:
 Orglyn - Pipe Organ (Air, Earth) - AC
 Sichord - Harpsichord (Air, Water) - AD
-AE - Vocal (Air, Cold) - AE
+Pengwing - Vocal (Air, Cold) - AE
 Wamphyb - Vocal (Like Fwog) (Earth, Water) - CD
-CE - Drum (Earth, Cold) - CE
+DrUmMaizer - Drum (Earth, Cold) - CE
 Mawrus - Vocal (Like Maw) (Water, Cold) - DE
 
 Triples:
 Errnst - Maracas (Air, Earth, Water) - ACD
-ACE - ??? (Air, Earth, Cold) - ACE
-ADE - ??? (Air, Water, Cold) - ADE
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 
 Quads:

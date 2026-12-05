@@ -9,31 +9,31 @@ Flocket - Choir VST (Air) - A
 Sappot - Vocal (like Potbelly) (Plant) - B
 oOdu - Djembe (Earth) - C
 BomArr - Vocal (Like Mammott) (Cold) - E
-H - Vocal (Like Kayna) (Fire) - H
+Scorchenade - Vocal (Like Kayna) (Fire) - H
 
 Doubles:
 TuBoogul - Bugle (Air, Plant) - AB
 Orglyn - Pipe Organ (Air, Earth) - AC
-AE - Vocal (Air, Cold) - AE
-AH - Vocal (Air, Fire) - AH
+Pengwing - Vocal (Air, Cold) - AE
+fWhishL - Vocal (Air, Fire) - AH
 Arackuotair - Ukulele (Plant, Earth) - BC
-BE - ??? (Plant, Cold) - BE
-BH - Cajón (Plant, Fire) - BH
-CE - Drum (Earth, Cold) - CE
+FFlurryFFrost - ??? (Plant, Cold) - BE
+Flajón - Cajón (Plant, Fire) - BH
+DrUmMaizer - Drum (Earth, Cold) - CE
 Ankylava - Electric Synthesizer (Earth, Fire) - CH
-EH - ??? (Cold, Fire) - EH
+Croast - Erhu (Cold, Fire) - EH
 
 Triples:
 Plandreef - Oboe (Air, Plant, Earth) - ABC
-ABE - ??? (Air, Plant, Cold) - ABE
-ABH - ??? (Air, Plant, Fire) - ABH
-ACE - ??? (Air, Earth, Cold) - ACE
-ACH - Flugelhorn (Air, Earth, Fire) - ACH
-AEH - ??? (Air, Cold, Fire) - AEH
-BCE - ??? (Plant, Earth, Cold) - BCE
-BCH - Muted Tuba (Plant, Earth, Fire) - BCH
-BEH - ??? (Plant, Cold, Fire) - BEH
-CEH - ??? (Earth, Cold, Fire) - CEH
+Boreadum - Timpani (Air, Plant, Cold) - ABE
+Charrble - Vocal (like Baarb) (Air, Plant, Fire) - ABH
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
+Vaprpluck - Domra (Air, Cold, Fire) - AEH
+Martiqwa - Cello (Plant, Earth, Cold) - BCE
+Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
+Flazzyrt - Brass (Plant, Cold, Fire) - BEH
+Carnolava - Synthesized drum kit (like Ziggurab) (Earth, Cold, Fire) - CEH
 
 Quads:
 ABCE - ??? (Air, Plant, Earth, Cold) - ABCE
