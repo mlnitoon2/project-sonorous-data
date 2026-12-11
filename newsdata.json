@@ -1,5 +1,11 @@
 	[
 		{
+		    "title": "Update 1.3.2 \"The Christmas 2026 Update\" now out!",
+		    "body": "Advent Calendar:\nFor the next 15 days, login every day to claim an exclusive reward! These include new monsters, titles & costumes. The last reward releases December 25th, alongside another update. If you miss a day, you can buy the reward with Robux.\n\nQuests:\nYou can now complete quests to earn currency! There are currently 170 quests.\n\nNew Anims:\nWe've upgraded our animation system once again, and with that comes a bunch of new animations, mostly on Jehyre's Factory.\n\nCostumes:\nYou can now own multiple costumes for a monster and switch between them!\n\nNew limited time titles: Christmas & Christmas 2026. The latter will never be available again after this month!\n\nYou can now send Opals to friends, Wamphyb finally makes sound on Key Island, and we've completely redone the grid system.\n\nA LOT of bugs were squashed.",
+		    "date_created": 1797033600,
+		    "date_expires": 1798956000
+		},
+		{
 			"title": "🏳️‍⚧️ Happy National Transgender Awareness Week 🏳️‍⚧️",
 			"body": "Transgender Awareness Week is a time to recognize and celebrate transgender people and to reflect on the ongoing work for safety, dignity, and equality. To mark the week, here's a free costume: HurdyFreezy (Transgender Awareness Week 2026).",
 			"rewards": [{"type": "costume", "id": 7}],
