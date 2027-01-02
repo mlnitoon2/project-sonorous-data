@@ -1,0 +1,43 @@
+Key Museum
+Status: Planned; release date TBD.
+Type: Elemental Compile Quad Island.
+Elements: ACFH (Air, Earth, Key, Fire).
+Key Fire.
+
+Singles:
+Flocket - Choir VST (Air) - A
+oOdu - Djembe (Earth) - C
+Lockrock - Drum & Cymbals (Key) - F
+Scorchenade - Vocal (Like Kayna) (Fire) - H
+
+Doubles:
+Orglyn - Pipe Organ (Air, Earth) - AC
+Burmarrow - Harp (Air, Key) - AF
+fWhishL - Vocal (Air, Fire) - AH
+Bopell - Bells (Earth, Key) - CF
+Ankylava - Electric Synthesizer (Earth, Fire) - CH
+Vyrknd - Tesla coil (Key, Fire) - FH
+
+Triples:
+Yaţay'a - Vocal (Like Peckidna) (Air, Earth, Key) - ACF
+Majulava - Flugelhorn (Air, Earth, Fire) - ACH
+AFH - ??? (Air, Key, Fire) - AFH
+Steggylava - Musical saw (Earth, Key, Fire) - CFH
+
+Quads:
+ACFH - ??? (Air, Earth, Key, Fire) - ACFH
+
+Chromatics:
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
+P07 - Bongos (Chromatic Fire) - P07
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+TBD
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

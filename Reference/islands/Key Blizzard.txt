@@ -1,0 +1,43 @@
+Key Blizzard
+Status: Planned; release date TBD.
+Type: Elemental Teleport Quad Island.
+Elements: BDEF (Plant, Water, Cold, Key).
+Key Cold.
+
+Singles:
+Sappot - Vocal (like Potbelly) (Plant) - B
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+
+Doubles:
+Sprimba - Marimba (Plant, Water) - BD
+FFlurryFFrost - Vocal (Like Furcorn) (Plant, Cold) - BE
+Hoodwinkz - Vocal (Like Scallyrags) (Plant, Key) - BF
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
+WaaVox - Otamatone (Water, Key) - DF
+Poeq - Piano (Cold, Key) - EF
+
+Triples:
+Thawimba - Kalimba (Plant, Water, Cold) - BDE
+Gawtwurm - Synthesized muted electric guitar (Plant, Water, Key) - BDF
+BEF - ??? (Plant, Cold, Key) - BEF
+Bouldin - Flute (Water, Cold, Key) - DEF
+
+Quads:
+BDEF - ??? (Plant, Water, Cold, Key) - BDEF
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+Vyrdiit - Bassoon (Chromatic Plant) - P04
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+TBD
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

@@ -1,0 +1,43 @@
+Key Tropopause
+Status: Planned; release date TBD.
+Type: Elemental Zapping Quad Island.
+Elements: ACEF (Air, Earth, Cold, Key).
+Key Air.
+
+Singles:
+Flocket - Choir VST (Air) - A
+oOdu - Djembe (Earth) - C
+BomArr - Vocal (Like Mammott) (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+
+Doubles:
+Orglyn - Pipe Organ (Air, Earth) - AC
+Pengwing - Vocal (Air, Cold) - AE
+Burmarrow - Harp (Air, Key) - AF
+DrUmMaizer - Drum (Earth, Cold) - CE
+Bopell - Bells (Earth, Key) - CF
+Poeq - Piano (Cold, Key) - EF
+
+Triples:
+Yipaee - Vocal (like PomPom) (Air, Earth, Cold) - ACE
+Yaţay'a - Vocal (Like Peckidna) (Air, Earth, Key) - ACF
+AEF - ??? (Air, Cold, Key) - AEF
+Taikor - Taiko drum (Earth, Cold, Key) - CEF
+
+Quads:
+ACEF - ??? (Air, Earth, Cold, Key) - ACEF
+
+Chromatics:
+QlariQ'ill - Clarinet (Chromatic Earth) - P02
+Triturtoud - E-Piano (Chromatic Air) - P03
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+TBD
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK

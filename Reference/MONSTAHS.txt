@@ -48,24 +48,24 @@ Vaprpluck - Domra (Air, Cold, Fire) - AEH
 AFH - ??? (Air, Key, Fire) - AFH
 Tambrello - Cymbals (Plant, Earth, Water) - BCD
 Martiqwa - Cello (Plant, Earth, Cold) - BCE
-BCF - ??? (Plant, Earth, Key) - BCF
+BCF - Persian battle drums (Plant, Earth, Key) - BCF
 Bampilava - Synthesized drum kit (like Repatillo) (Plant, Earth, Fire) - BCH
 Thawimba - Kalimba (Plant, Water, Cold) - BDE
 Gawtwurm - Synthesized muted electric guitar (Plant, Water, Key) - BDF
 Bamboe - Oboe (Plant, Water, Fire) - BDH
 BEF - ??? (Plant, Cold, Key) - BEF
 Flazzyrt - Brass (Plant, Cold, Fire) - BEH
-BFH - ??? (Plant, Key, Fire) - BFH
+BFH - Pungi (Plant, Key, Fire) - BFH
 Construkt'i - Electronic drum kit (Earth, Water, Cold) - CDE
 SynchLock - Synth (Earth, Water, Key) - CDF
 Pachylava - Hum vocal (Earth, Water, Fire) - CDH
 Taikor - Taiko drum (Earth, Cold, Key) - CEF
 Carnolava - Synthesized drum kit (like Ziggurab) (Earth, Cold, Fire) - CEH
-CFH - ??? (Earth, Key, Fire) - CFH
+Steggylava - Musical saw (Earth, Key, Fire) - CFH
 Bouldin - Flute (Water, Cold, Key) - DEF
 Nadagua - Water gong (Water, Cold, Fire) - DEH
-DFH - ??? (Water, Key, Fire) - DFH
-EFH - ??? (Cold, Key, Fire) - EFH
+DFH - Ghatam (Water, Key, Fire) - DFH
+EFH - Berimbau (Cold, Key, Fire) - EFH
 
 Quads:
 Tapp'osquid - Drum kit (Air, Plant, Earth, Water) - ABCD

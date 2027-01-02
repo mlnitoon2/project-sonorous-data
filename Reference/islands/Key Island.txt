@@ -1,5 +1,8 @@
 Key Island
 Status: Existing island (game island ID 4).
+Type: Elemental Compile Quad Island.
+Elements: CDEF (Earth, Water, Cold, Key).
+Key Earth.
 Current compiler/shop roster is CDEF.
 
 Singles:

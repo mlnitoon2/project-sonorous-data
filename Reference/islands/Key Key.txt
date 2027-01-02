@@ -1,0 +1,43 @@
+Key Key
+Status: Planned; release date TBD.
+Type: Elemental Teleport Quad Island.
+Elements: ADEF (Air, Water, Cold, Key).
+Key Water.
+
+Singles:
+Flocket - Choir VST (Air) - A
+Dewdish - Vocal (Like Toe Jammer) (Water) - D
+BomArr - Vocal (Like Mammott) (Cold) - E
+Lockrock - Drum & Cymbals (Key) - F
+
+Doubles:
+Sichord - Harpsichord (Air, Water) - AD
+Pengwing - Vocal (Air, Cold) - AE
+Burmarrow - Harp (Air, Key) - AF
+Mawrus - Vocal (Like Maw) (Water, Cold) - DE
+WaaVox - Otamatone (Water, Key) - DF
+Poeq - Piano (Cold, Key) - EF
+
+Triples:
+Kongaalu - Conga drum (Air, Water, Cold) - ADE
+Clackire - Rhythm bone (Air, Water, Key) - ADF
+AEF - ??? (Air, Cold, Key) - AEF
+Bouldin - Flute (Water, Cold, Key) - DEF
+
+Quads:
+ADEF - ??? (Air, Water, Cold, Key) - ADEF
+
+Chromatics:
+Fruicca - Cuica (Chromatic Water) - P01
+Triturtoud - E-Piano (Chromatic Air) - P03
+Hainglowb - Glass Harmonica (Chromatic Cold) - P05
+K'pirra - Ekpiri Rattle (Chromatic Key) - P06
+
+Warped:
+Mecalido - Melodica (Warped Key) - K
+
+Seasonals:
+TBD
+
+Other monsters:
+Blank Monster - Bass (Blank) - BLANK
